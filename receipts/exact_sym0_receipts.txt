@@ -1,0 +1,28 @@
+$ build/json_exact_certify --no-sym --json certs/qldpc-challenge-export/108-12-8.json
+file=108-12-8.json n=108 k=12 opp_x_k=12 opp_z_k=12 w_max=6 fc_x=0 fc_z=0 ortho=1 sym=0 d_x=8 d_z=8 nodes_x=17849 nodes_z=16830 sec=0.008 wx=[15,41,53,65,71,78,82,103] wz=[9,11,18,31,48,58,99,106]
+$ build/json_exact_certify --no-sym --json certs/qldpc-challenge-export/112-14-8.json
+file=112-14-8.json n=112 k=14 opp_x_k=14 opp_z_k=14 w_max=6 fc_x=0 fc_z=0 ortho=1 sym=0 d_x=8 d_z=8 nodes_x=19909 nodes_z=19863 sec=0.007 wx=[7,33,40,42,53,73,89,100] wz=[6,37,44,58,69,81,86,102]
+$ build/json_exact_certify --no-sym --json certs/qldpc-challenge-export/124-10-12.json
+file=124-10-12.json n=124 k=10 opp_x_k=10 opp_z_k=10 w_max=6 fc_x=0 fc_z=0 ortho=1 sym=0 d_x=12 d_z=12 nodes_x=527979 nodes_z=471658 sec=0.089 wx=[10,25,41,46,48,68,71,74,76,79,103,106] wz=[3,8,13,16,31,34,57,65,84,90,119,121]
+$ build/json_exact_certify --no-sym --json certs/qldpc-challenge-export/144-16-10.json
+file=144-16-10.json n=144 k=16 opp_x_k=16 opp_z_k=16 w_max=6 fc_x=0 fc_z=0 ortho=1 sym=0 d_x=10 d_z=10 nodes_x=151355 nodes_z=152446 sec=0.055 wx=[2,6,26,35,43,45,58,77,83,122] wz=[1,30,57,70,86,111,117,118,126,134]
+$ build/json_exact_certify --no-sym --json certs/qldpc-challenge-export/154-22-9.json
+file=154-22-9.json n=154 k=22 opp_x_k=22 opp_z_k=22 w_max=6 fc_x=0 fc_z=0 ortho=1 sym=0 d_x=9 d_z=9 nodes_x=63399 nodes_z=66096 sec=0.020 wx=[26,38,92,98,113,125,130,140,143] wz=[12,23,37,54,81,116,121,142,145]
+$ build/json_exact_certify --no-sym --json certs/qldpc-challenge-export/160-20-10.json
+file=160-20-10.json n=160 k=20 opp_x_k=20 opp_z_k=20 w_max=6 fc_x=0 fc_z=0 ortho=1 sym=0 d_x=10 d_z=10 nodes_x=169969 nodes_z=183232 sec=0.037 wx=[55,56,77,80,85,105,115,130,136,140] wz=[5,31,34,54,65,66,111,136,145,152]
+$ build/json_exact_certify --no-sym --json certs/qldpc-challenge-export/160-8-14.json
+file=160-8-14.json n=160 k=8 opp_x_k=8 opp_z_k=8 w_max=6 fc_x=0 fc_z=0 ortho=1 sym=0 d_x=14 d_z=14 nodes_x=3396051 nodes_z=3352834 sec=0.349 wx=[3,16,46,56,123,133,135,139,143,144,146,148,157,159] wz=[1,6,19,23,34,39,46,71,76,86,96,102,133,142]
+$ build/json_exact_certify --no-sym --json certs/qldpc-challenge-export/168-24-10.json
+file=168-24-10.json n=168 k=24 opp_x_k=24 opp_z_k=24 w_max=6 fc_x=0 fc_z=0 ortho=1 sym=0 d_x=10 d_z=10 nodes_x=212702 nodes_z=217393 sec=0.027 wx=[2,3,6,54,65,69,94,114,134,160] wz=[10,36,58,63,70,79,111,142,151,156]
+$ build/json_exact_certify --no-sym --json certs/qldpc-challenge-export/216-24-12.json
+file=216-24-12.json n=216 k=24 opp_x_k=24 opp_z_k=24 w_max=6 fc_x=0 fc_z=0 ortho=1 sym=0 d_x=12 d_z=12 nodes_x=1263438 nodes_z=1215214 sec=0.127 wx=[73,96,100,105,130,132,141,148,159,170,178,203] wz=[63,88,96,112,117,124,135,144,148,183,187,213]
+$ build/json_exact_certify --no-sym --json certs/qldpc-challenge-export/240-30-12.json
+file=240-30-12.json n=240 k=30 opp_x_k=30 opp_z_k=30 w_max=6 fc_x=0 fc_z=0 ortho=1 sym=0 d_x=12 d_z=12 nodes_x=1907331 nodes_z=1863093 sec=0.158 wx=[0,30,52,59,60,127,155,156,166,180,188,195] wz=[28,36,44,58,84,138,163,173,174,181,196,203]
+$ build/json_exact_certify --no-sym --json certs/qldpc-challenge-export/252-28-13.json
+file=252-28-13.json n=252 k=28 opp_x_k=28 opp_z_k=28 w_max=6 fc_x=0 fc_z=0 ortho=1 sym=0 d_x=13 d_z=13 nodes_x=4146491 nodes_z=3982800 sec=0.296 wx=[5,9,21,24,35,47,122,125,134,135,190,194,250] wz=[58,60,64,72,116,142,145,156,172,214,217,226,243]
+$ build/json_exact_certify --no-sym --json certs/qldpc-challenge-export/252-36-11.json
+file=252-36-11.json n=252 k=36 opp_x_k=36 opp_z_k=36 w_max=6 fc_x=0 fc_z=0 ortho=1 sym=0 d_x=11 d_z=11 nodes_x=665141 nodes_z=713920 sec=0.070 wx=[0,18,24,36,79,109,115,165,176,177,235] wz=[0,18,29,47,116,149,151,162,169,191,199]
+$ build/json_exact_certify --no-sym --json certs/qldpc-challenge-export/252-36-12.json
+file=252-36-12.json n=252 k=36 opp_x_k=36 opp_z_k=36 w_max=6 fc_x=0 fc_z=0 ortho=1 sym=0 d_x=12 d_z=12 nodes_x=2167275 nodes_z=2210908 sec=0.161 wx=[5,17,21,32,77,86,97,106,122,137,167,215] wz=[15,33,48,61,83,124,158,159,174,223,227,248]
+$ build/json_exact_certify --no-sym --json certs/qldpc-challenge-export/90-10-8.json
+file=90-10-8.json n=90 k=10 opp_x_k=10 opp_z_k=10 w_max=6 fc_x=0 fc_z=0 ortho=1 sym=0 d_x=8 d_z=8 nodes_x=18465 nodes_z=16803 sec=0.011 wx=[1,3,18,46,64,65,69,75] wz=[15,23,47,56,58,60,68,75]

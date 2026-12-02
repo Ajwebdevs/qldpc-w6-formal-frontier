@@ -1,0 +1,49 @@
+qldpc-w6-formal-frontier
+Copyright (C) 2026 Arjun S. Nair (@Ajwebdevs)
+
+This repository contains original Lean 4 pure-kernel formal verification
+modules, C++23 exact distance verification code, certified weight-6
+zero-4-cycle CSS qLDPC parity-check matrices, algebraic proofs, and
+circuit-level LER/layout benchmarks authored by Arjun S. Nair (@Ajwebdevs):
+
+  https://github.com/Ajwebdevs/qldpc-w6-formal-frontier
+
+Licensing & attribution terms:
+- Software, Lean 4 proof modules, and verification scripts (core/lean/,
+  campaigns/qldpc-w6/lean/, verify/, scripts/) are licensed under the
+  GNU Affero General Public License v3.0 (AGPL-3.0). Redistributions,
+  derivatives, and network-accessible modified versions must preserve
+  copyright/attribution notices and release source under AGPL-3.0.
+- Preprint text, figures, algebraic proofs, and verification receipts
+  (paper/, theory/, receipts/) are licensed under Creative Commons
+  Attribution-ShareAlike 4.0 International (CC-BY-SA-4.0); see
+  LICENSE-CONTENT.
+- Explicit Apache-2.0 Grant for Benchmark Submissions: All parity-check
+  matrix JSON files under codes/ in this repository, as well as all
+  PR-submitted certs/ and notes/ bundles generated from this work for
+  unitaryfoundation/qldpc-challenge, are additionally licensed under the
+  Apache License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+  at the recipient's option, so downstream users and the qldpc-challenge
+  benchmark repository may redistribute and incorporate them under
+  Apache-2.0 terms.
+
+Upstream Apache-2.0 attribution (Apache License 2.0, Section 4):
+- This repository includes code constructions derived from sparse weight-6
+  base templates (including keller_294 / template6x14 and keller_518 by
+  T. Keller, @TimoKellerMath) and JSON submission schemas/conventions from
+  unitaryfoundation/qldpc-challenge
+  (https://github.com/unitaryfoundation/qldpc-challenge), licensed under
+  the Apache License, Version 2.0. All original lift parameters, acyclic
+  templates, exact witnesses, formal proofs, and benchmark data are
+  documented in each file's provenance metadata.
+
+Prior-art attribution:
+This research builds on pair-partition CPM constructions by K. Okada and
+K. Kasai (arXiv:2607.14091), sparse weight-6 templates by T. Keller
+(@TimoKellerMath), M. de Messieres (@MicheldeMessieres), and @omar7550,
+coset lifted products by R. Rajpurohit, V. Lalitha, and S. S. Garani
+(arXiv:2610.12782) and board contributors (@vprusso, @MathysRennela,
+@rajendrarajpurohit), IBM Gross benchmarks by S. Bravyi et al.
+(Nature 627, 778-782, 2024), unbound d = 12 Lean 4 Gross verification by
+QECLean (QECLean/bb-distance-lean), and the QEC-pages/dist-m4ri solver by
+L. Pryadko et al.

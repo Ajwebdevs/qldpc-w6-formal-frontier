@@ -1,0 +1,11 @@
+name = "qldpc-w6-formal-frontier"
+version = "0.1.0"
+defaultTargets = ["FoundryCore", "CampaignQldpcW6"]
+
+[[lean_lib]]
+name = "FoundryCore"
+srcDir = "core/lean"
+
+[[lean_lib]]
+name = "CampaignQldpcW6"
+srcDir = "campaigns/qldpc-w6/lean"

@@ -1,0 +1,111 @@
+$ python3 scripts/diff_fuzz_deep.py
+CLASS_A_HGP OK hgp_rep6_6_td6: n=61 k=1 opp=(1,1) td=6 d=(6,6) true=(6,6)
+CLASS_A_HGP OK hgp_rep6_6_td7: n=61 k=1 opp=(1,1) td=7 d=(6,6) true=(6,6)
+CLASS_A_HGP OK hgp_rep6_8_td6: n=83 k=1 opp=(1,1) td=6 d=(6,6) true=(8,6)
+CLASS_A_HGP OK hgp_rep6_8_td8: n=83 k=1 opp=(1,1) td=8 d=(8,6) true=(8,6)
+CLASS_A_HGP OK hgp_rep6_8_td9: n=83 k=1 opp=(1,1) td=9 d=(8,6) true=(8,6)
+CLASS_A_HGP OK hgp_rep7_7_td7: n=85 k=1 opp=(1,1) td=7 d=(7,7) true=(7,7)
+CLASS_A_HGP OK hgp_rep7_7_td8: n=85 k=1 opp=(1,1) td=8 d=(7,7) true=(7,7)
+CLASS_A_HGP OK hgp_rep8_8_td8: n=113 k=1 opp=(1,1) td=8 d=(8,8) true=(8,8)
+CLASS_A_HGP OK hgp_rep8_8_td9: n=113 k=1 opp=(1,1) td=9 d=(8,8) true=(8,8)
+CLASS_A_HGP OK hgp_rep7_9_td7: n=111 k=1 opp=(1,1) td=7 d=(7,7) true=(9,7)
+CLASS_A_HGP OK hgp_rep7_9_td9: n=111 k=1 opp=(1,1) td=9 d=(9,7) true=(9,7)
+CLASS_A_HGP OK hgp_rep7_9_td10: n=111 k=1 opp=(1,1) td=10 d=(9,7) true=(9,7)
+CLASS_A_HGP OK hgp_rep8_10_td8: n=143 k=1 opp=(1,1) td=8 d=(8,8) true=(10,8)
+CLASS_A_HGP OK hgp_rep8_10_td10: n=143 k=1 opp=(1,1) td=10 d=(10,8) true=(10,8)
+CLASS_A_HGP OK hgp_rep8_10_td11: n=143 k=1 opp=(1,1) td=11 d=(10,8) true=(10,8)
+CLASS_A_HGP OK hgp_toric6_6_td6: n=72 k=2 opp=(2,2) td=6 d=(6,6) true=(6,6)
+CLASS_A_HGP OK hgp_toric6_6_td7: n=72 k=2 opp=(2,2) td=7 d=(6,6) true=(6,6)
+CLASS_A_HGP OK hgp_toric6_8_td6: n=96 k=2 opp=(2,2) td=6 d=(6,6) true=(6,6)
+CLASS_A_HGP OK hgp_toric6_8_td7: n=96 k=2 opp=(2,2) td=7 d=(6,6) true=(6,6)
+CLASS_A_HGP OK hgp_toric7_7_td7: n=98 k=2 opp=(2,2) td=7 d=(7,7) true=(7,7)
+CLASS_A_HGP OK hgp_toric7_7_td8: n=98 k=2 opp=(2,2) td=8 d=(7,7) true=(7,7)
+CLASS_A_HGP OK hgp_toric8_8_td8: n=128 k=2 opp=(2,2) td=8 d=(8,8) true=(8,8)
+CLASS_A_HGP OK hgp_toric8_8_td9: n=128 k=2 opp=(2,2) td=9 d=(8,8) true=(8,8)
+CLASS_A_HGP OK hgp_bch15_r6_td6: n=140 k=5 opp=(5,5) td=6 d=(6,6) true=(6,7)
+CLASS_A_HGP OK hgp_bch15_r6_td7: n=140 k=5 opp=(5,5) td=7 d=(6,7) true=(6,7)
+CLASS_A_HGP OK hgp_bch15_r6_td8: n=140 k=5 opp=(5,5) td=8 d=(6,7) true=(6,7)
+CLASS_A_HGP OK hgp_bch15_r7_td7: n=165 k=5 opp=(5,5) td=7 d=(7,7) true=(7,7)
+CLASS_A_HGP OK hgp_bch15_r7_td8: n=165 k=5 opp=(5,5) td=8 d=(7,7) true=(7,7)
+CLASS_A_HGP OK hgp_bch15_r8_td7: n=190 k=5 opp=(5,5) td=7 d=(7,7) true=(8,7)
+CLASS_A_HGP OK hgp_bch15_r8_td8: n=190 k=5 opp=(5,5) td=8 d=(8,7) true=(8,7)
+CLASS_A_HGP OK hgp_bch15_r8_td9: n=190 k=5 opp=(5,5) td=9 d=(8,7) true=(8,7)
+CLASS_A_HGP OK hgp_bch15_r9_td7: n=215 k=5 opp=(5,5) td=7 d=(7,7) true=(9,7)
+CLASS_A_HGP OK hgp_bch15_r9_td9: n=215 k=5 opp=(5,5) td=9 d=(9,7) true=(9,7)
+CLASS_A_HGP OK hgp_bch15_r9_td10: n=215 k=5 opp=(5,5) td=10 d=(9,7) true=(9,7)
+CLASS_A_HGP OK hgp_sim15_r6_td6: n=145 k=4 opp=(4,4) td=6 d=(6,6) true=(6,8)
+CLASS_A_HGP OK hgp_sim15_r6_td8: n=145 k=4 opp=(4,4) td=8 d=(6,8) true=(6,8)
+CLASS_A_HGP OK hgp_sim15_r6_td9: n=145 k=4 opp=(4,4) td=9 d=(6,8) true=(6,8)
+CLASS_A_HGP OK hgp_sim15_r7_td7: n=171 k=4 opp=(4,4) td=7 d=(7,7) true=(7,8)
+CLASS_A_HGP OK hgp_sim15_r7_td8: n=171 k=4 opp=(4,4) td=8 d=(7,8) true=(7,8)
+CLASS_A_HGP OK hgp_sim15_r7_td9: n=171 k=4 opp=(4,4) td=9 d=(7,8) true=(7,8)
+CLASS_A_HGP OK hgp_rm16_r6_td6: n=151 k=5 opp=(5,5) td=6 d=(6,6) true=(6,8)
+CLASS_A_HGP OK hgp_rm16_r6_td8: n=151 k=5 opp=(5,5) td=8 d=(6,8) true=(6,8)
+CLASS_A_HGP OK hgp_rm16_r6_td9: n=151 k=5 opp=(5,5) td=9 d=(6,8) true=(6,8)
+CLASS_A_HGP OK hgp_c14_r6_td6: n=134 k=4 opp=(4,4) td=6 d=(6,6) true=(6,7)
+CLASS_A_HGP OK hgp_c14_r6_td7: n=134 k=4 opp=(4,4) td=7 d=(6,7) true=(6,7)
+CLASS_A_HGP OK hgp_c14_r6_td8: n=134 k=4 opp=(4,4) td=8 d=(6,7) true=(6,7)
+CLASS_A_HGP OK hgp_c14_r7_td7: n=158 k=4 opp=(4,4) td=7 d=(7,7) true=(7,7)
+CLASS_A_HGP OK hgp_c14_r7_td8: n=158 k=4 opp=(4,4) td=8 d=(7,7) true=(7,7)
+CLASS_A_HGP OK hgp_c12_c12_td8: n=244 k=4 opp=(4,4) td=8 d=(8,8) true=(8,8)
+CLASS_A_HGP OK hgp_c12_c12_td9: n=244 k=4 opp=(4,4) td=9 d=(8,8) true=(8,8)
+CLASS_A_HGP OK hgp_c14_c11_td7: n=244 k=8 opp=(8,8) td=7 d=(7,7) true=(7,7)
+CLASS_A_HGP OK hgp_c14_c11_td8: n=244 k=8 opp=(8,8) td=8 d=(7,7) true=(7,7)
+CLASS_A_HGP_PASS: 52/52 sym=0 checks exact across 21 codes
+CLASS_B OK 72-12-6.json td=6: n=72 k=12 opp=(12,12) d=(6,6) nodes=(774,790) sec=0.002
+CLASS_B OK 72-12-6.json td=7: n=72 k=12 opp=(12,12) d=(6,6) nodes=(782,798) sec=0.003
+CLASS_B OK 72-8-8.json td=8: n=72 k=8 opp=(8,8) d=(8,8) nodes=(8492,8410) sec=0.005
+CLASS_B OK 72-8-8.json td=9: n=72 k=8 opp=(8,8) d=(8,8) nodes=(8500,8452) sec=0.007
+CLASS_B OK 80-6-10.json td=10: n=80 k=6 opp=(6,6) d=(10,10) nodes=(52166,93323) sec=0.016
+CLASS_B OK 80-6-10.json td=11: n=80 k=6 opp=(6,6) d=(10,10) nodes=(53133,93343) sec=0.014
+CLASS_B OK 90-8-10.json td=10: n=90 k=8 opp=(8,8) d=(10,10) nodes=(76229,74257) sec=0.012
+CLASS_B OK 90-8-10.json td=11: n=90 k=8 opp=(8,8) d=(10,10) nodes=(76379,74962) sec=0.014
+CLASS_B OK 98-6-12.json td=12: n=98 k=6 opp=(6,6) d=(12,12) nodes=(648905,595284) sec=0.059
+CLASS_B OK 98-6-12.json td=13: n=98 k=6 opp=(6,6) d=(12,12) nodes=(649963,596373) sec=0.059
+CLASS_B OK 108-8-10.json td=10: n=108 k=8 opp=(8,8) d=(10,10) nodes=(49992,60996) sec=0.010
+CLASS_B OK 108-8-10.json td=11: n=108 k=8 opp=(8,8) d=(10,10) nodes=(57351,63469) sec=0.013
+CLASS_B OK 120-8-12.json td=12: n=120 k=8 opp=(8,8) d=(12,12) nodes=(707456,680929) sec=0.060
+CLASS_B OK 120-8-12.json td=13: n=120 k=8 opp=(8,8) d=(12,12) nodes=(712374,688398) sec=0.058
+CLASS_B OK 144-12-12.json td=12: n=144 k=12 opp=(12,12) d=(12,12) nodes=(320230,401094) sec=0.042
+CLASS_B OK 144-12-12.json td=13: n=144 k=12 opp=(12,12) d=(12,12) nodes=(321914,401723) sec=0.046
+CLASS_B OK 90-10-8.json td=8: n=90 k=10 opp=(10,10) d=(8,8) nodes=(18465,16803) sec=0.006
+CLASS_B OK 90-10-8.json td=9: n=90 k=10 opp=(10,10) d=(8,8) nodes=(21981,18492) sec=0.007
+CLASS_B OK 154-22-9.json td=9: n=154 k=22 opp=(22,22) d=(9,9) nodes=(63399,66096) sec=0.017
+CLASS_B OK 154-22-9.json td=10: n=154 k=22 opp=(22,22) d=(9,9) nodes=(67924,99455) sec=0.018
+CLASS_B OK 108-12-8.json td=8: n=108 k=12 opp=(12,12) d=(8,8) nodes=(17849,16830) sec=0.007
+CLASS_B OK 108-12-8.json td=9: n=108 k=12 opp=(12,12) d=(8,8) nodes=(24105,28301) sec=0.009
+CLASS_B OK 112-14-8.json td=8: n=112 k=14 opp=(14,14) d=(8,8) nodes=(19909,19863) sec=0.006
+CLASS_B OK 112-14-8.json td=9: n=112 k=14 opp=(14,14) d=(8,8) nodes=(19947,23361) sec=0.006
+CLASS_B_PASS: 24/24 sym=0 JSON benchmark runs exact (total_nodes=8130021)
+CLASS_C_PERT OK pert_iso_72_8_8_td1: n=73 k=9 opp=(9,9) td=1 d=(1,1) true=(1,1)
+CLASS_C_PERT OK pert_iso_72_8_8_td2: n=73 k=9 opp=(9,9) td=2 d=(1,1) true=(1,1)
+CLASS_C_PERT OK pert_iso_90_10_8_td1: n=91 k=11 opp=(11,11) td=1 d=(1,1) true=(1,1)
+CLASS_C_PERT OK pert_iso_90_10_8_td2: n=91 k=11 opp=(11,11) td=2 d=(1,1) true=(1,1)
+CLASS_C_PERT OK pert_red_del_72_td8: n=72 k=8 opp=(8,8) td=8 d=(8,8) true=(8,8)
+CLASS_C_PERT OK pert_red_del_72_td9: n=72 k=8 opp=(8,8) td=9 d=(8,8) true=(8,8)
+CLASS_C_PERT OK pert_red_del_144_td12: n=144 k=12 opp=(12,12) td=12 d=(12,12) true=(12,12)
+CLASS_C_PERT OK pert_red_del_144_td13: n=144 k=12 opp=(12,12) td=13 d=(12,12) true=(12,12)
+CLASS_C_PERT OK pert_corner_hgp7_td1: n=85 k=2 opp=(2,2) td=1 d=(1,1) true=(3,1)
+CLASS_C_PERT OK pert_corner_hgp7_td3: n=85 k=2 opp=(2,2) td=3 d=(3,1) true=(3,1)
+CLASS_C_PERT OK pert_corner_hgp7_td4: n=85 k=2 opp=(2,2) td=4 d=(3,1) true=(3,1)
+CLASS_C_PERT OK pert_hole_x_hgp7_td3: n=85 k=2 opp=(2,2) td=3 d=(3,3) true=(4,3)
+CLASS_C_PERT OK pert_hole_x_hgp7_td4: n=85 k=2 opp=(2,2) td=4 d=(4,3) true=(4,3)
+CLASS_C_PERT OK pert_hole_x_hgp7_td5: n=85 k=2 opp=(2,2) td=5 d=(4,3) true=(4,3)
+CLASS_C_PERT OK pert_hole_z_hgp7_td3: n=85 k=2 opp=(2,2) td=3 d=(3,3) true=(3,4)
+CLASS_C_PERT OK pert_hole_z_hgp7_td4: n=85 k=2 opp=(2,2) td=4 d=(3,4) true=(3,4)
+CLASS_C_PERT OK pert_hole_z_hgp7_td5: n=85 k=2 opp=(2,2) td=5 d=(3,4) true=(3,4)
+CLASS_C_PERT OK pert_dsum_72_c422_td2: n=76 k=10 opp=(10,10) td=2 d=(2,2) true=(2,2)
+CLASS_C_PERT OK pert_dsum_72_c422_td3: n=76 k=10 opp=(10,10) td=3 d=(2,2) true=(2,2)
+CLASS_C_PERT OK pert_dsum_90_steane_td3: n=97 k=11 opp=(11,11) td=3 d=(3,3) true=(3,3)
+CLASS_C_PERT OK pert_dsum_90_steane_td4: n=97 k=11 opp=(11,11) td=4 d=(3,3) true=(3,3)
+CLASS_C_PERT OK pert_dsum_90_asym32_td2: n=98 k=11 opp=(11,11) td=2 d=(2,2) true=(3,2)
+CLASS_C_PERT OK pert_dsum_90_asym32_td3: n=98 k=11 opp=(11,11) td=3 d=(3,2) true=(3,2)
+CLASS_C_PERT OK pert_dsum_90_asym32_td4: n=98 k=11 opp=(11,11) td=4 d=(3,2) true=(3,2)
+CLASS_C_PERT OK pert_dsum_144_asym54_td4: n=176 k=13 opp=(13,13) td=4 d=(4,4) true=(5,4)
+CLASS_C_PERT OK pert_dsum_144_asym54_td5: n=176 k=13 opp=(13,13) td=5 d=(5,4) true=(5,4)
+CLASS_C_PERT OK pert_dsum_144_asym54_td6: n=176 k=13 opp=(13,13) td=6 d=(5,4) true=(5,4)
+CLASS_C_PERT OK pert_dsum_144_asym56_td5: n=194 k=13 opp=(13,13) td=5 d=(5,5) true=(5,6)
+CLASS_C_PERT OK pert_dsum_144_asym56_td6: n=194 k=13 opp=(13,13) td=6 d=(5,6) true=(5,6)
+CLASS_C_PERT OK pert_dsum_144_asym56_td7: n=194 k=13 opp=(13,13) td=7 d=(5,6) true=(5,6)
+CLASS_C_PERT_PASS: 30/30 sym=0 checks exact across 12 codes
+DEEP_FUZZ_D6PLUS_PASS: Class A (HGP), Class B (JSON benchmarks, 8130021 nodes), and Class C (perturbations) exact under sym=0

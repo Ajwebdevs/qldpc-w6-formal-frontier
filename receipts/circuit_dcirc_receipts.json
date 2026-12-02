@@ -1,0 +1,1748 @@
+{
+  "stim_version": "1.16.0",
+  "rounds_evaluated": 2,
+  "gross_official_reference": {
+    "ok": true,
+    "rounds": 12,
+    "earned": {
+      "X": {
+        "value": 12,
+        "tier": "upper_bound"
+      },
+      "Z": {
+        "value": 12,
+        "tier": "upper_bound"
+      },
+      "d_circ": {
+        "value": 12,
+        "tier": "upper_bound"
+      }
+    }
+  },
+  "codes": [
+    {
+      "slug": "144-12-12",
+      "n": 144,
+      "k": 12,
+      "d": 12,
+      "family": "bivariate-bicycle",
+      "template": null,
+      "bare_schedule_label": "X-check term slots [3, 2, 4, 1, 5, 6], Z-check term slots [4, 2, 3, 5, 1, 0] over terms A_0..A_2, B_0..B_2",
+      "naive_sequential": {
+        "rounds": 2,
+        "cx_depth": 14,
+        "total_qubits": 288,
+        "per_round_layers": 16.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 7,
+        "d_circ_min_ub": 7,
+        "exact_both": true,
+        "tier": "C1",
+        "bases": {
+          "Z": {
+            "dmin": 7,
+            "dmax": 7,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 0.098,
+            "tier": "C1",
+            "full_size": [
+              288,
+              7950
+            ],
+            "searched_size": [
+              216,
+              1584
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 7,
+            "dmax": 7,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 0.122,
+            "tier": "C1",
+            "full_size": [
+              288,
+              7947
+            ],
+            "searched_size": [
+              216,
+              1584
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "optimized_bare": {
+        "rounds": 2,
+        "cx_depth": 7,
+        "total_qubits": 288,
+        "per_round_layers": 9.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 9,
+        "d_circ_min_ub": 10,
+        "exact_both": false,
+        "tier": "T0_interval",
+        "bases": {
+          "Z": {
+            "dmin": 9,
+            "dmax": 10,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 12.04,
+            "tier": "T0_interval",
+            "full_size": [
+              288,
+              8640
+            ],
+            "searched_size": [
+              216,
+              1584
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 9,
+            "dmax": 10,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 12.028,
+            "tier": "T0_interval",
+            "full_size": [
+              288,
+              8568
+            ],
+            "searched_size": [
+              216,
+              1584
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "flagged_interleaved": {
+        "rounds": 2,
+        "cx_depth": 7,
+        "total_qubits": 720,
+        "per_round_layers": 17.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 9,
+        "d_circ_min_ub": 12,
+        "exact_both": false,
+        "tier": "T0_interval",
+        "bases": {
+          "Z": {
+            "dmin": 9,
+            "dmax": 12,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 20.047,
+            "tier": "T0_interval",
+            "full_size": [
+              1152,
+              14544
+            ],
+            "searched_size": [
+              648,
+              2880
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 9,
+            "dmax": 12,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 20.047,
+            "tier": "T0_interval",
+            "full_size": [
+              1152,
+              14544
+            ],
+            "searched_size": [
+              648,
+              2880
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "board_circuit_verify_at_d": {
+        "eligible": true,
+        "ok": true,
+        "rounds": 12,
+        "earned": {
+          "X": {
+            "value": 12,
+            "tier": "upper_bound"
+          },
+          "Z": {
+            "value": 12,
+            "tier": "upper_bound"
+          },
+          "d_circ": {
+            "value": 12,
+            "tier": "upper_bound"
+          }
+        }
+      },
+      "full_rounds_d_exact": null
+    },
+    {
+      "slug": "90-10-8",
+      "n": 90,
+      "k": 10,
+      "d": 8,
+      "family": "pair-partition-cpm",
+      "template": "f8x18_a",
+      "bare_schedule_label": "base_lifted_f8x18_a_s2",
+      "naive_sequential": {
+        "rounds": 2,
+        "cx_depth": 14,
+        "total_qubits": 170,
+        "per_round_layers": 16.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 4,
+        "d_circ_min_ub": 4,
+        "exact_both": true,
+        "tier": "C1",
+        "bases": {
+          "Z": {
+            "dmin": 5,
+            "dmax": 5,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 0.032,
+            "tier": "C1",
+            "full_size": [
+              160,
+              4297
+            ],
+            "searched_size": [
+              120,
+              890
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 4,
+            "dmax": 4,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 0.054,
+            "tier": "C1",
+            "full_size": [
+              160,
+              4290
+            ],
+            "searched_size": [
+              120,
+              890
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "optimized_bare": {
+        "rounds": 2,
+        "cx_depth": 8,
+        "total_qubits": 170,
+        "per_round_layers": 10.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 6,
+        "d_circ_min_ub": 6,
+        "exact_both": true,
+        "tier": "C1",
+        "bases": {
+          "Z": {
+            "dmin": 6,
+            "dmax": 6,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 0.041,
+            "tier": "C1",
+            "full_size": [
+              160,
+              4735
+            ],
+            "searched_size": [
+              120,
+              890
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 6,
+            "dmax": 6,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 0.063,
+            "tier": "C1",
+            "full_size": [
+              160,
+              4715
+            ],
+            "searched_size": [
+              120,
+              890
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "flagged_interleaved": {
+        "rounds": 2,
+        "cx_depth": 8,
+        "total_qubits": 410,
+        "per_round_layers": 20.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 8,
+        "d_circ_min_ub": 8,
+        "exact_both": true,
+        "tier": "C1",
+        "bases": {
+          "Z": {
+            "dmin": 8,
+            "dmax": 8,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 0.274,
+            "tier": "C1",
+            "full_size": [
+              640,
+              7970
+            ],
+            "searched_size": [
+              360,
+              1610
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 8,
+            "dmax": 8,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 0.331,
+            "tier": "C1",
+            "full_size": [
+              640,
+              7965
+            ],
+            "searched_size": [
+              360,
+              1610
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "board_circuit_verify_at_d": {
+        "eligible": true,
+        "ok": true,
+        "rounds": 8,
+        "earned": {
+          "X": {
+            "value": 8,
+            "tier": "upper_bound"
+          },
+          "Z": {
+            "value": 8,
+            "tier": "upper_bound"
+          },
+          "d_circ": {
+            "value": 8,
+            "tier": "upper_bound"
+          }
+        }
+      },
+      "full_rounds_d_exact": {
+        "rounds": 8,
+        "cx_depth": 8,
+        "total_qubits": 410,
+        "per_round_layers": 20.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 8,
+        "d_circ_min_ub": 8,
+        "exact_both": true,
+        "tier": "C1",
+        "bases": {
+          "Z": {
+            "dmin": 8,
+            "dmax": 8,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 1.954,
+            "tier": "C1",
+            "full_size": [
+              2560,
+              36350
+            ],
+            "searched_size": [
+              1320,
+              6170
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 8,
+            "dmax": 8,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 1.901,
+            "tier": "C1",
+            "full_size": [
+              2560,
+              36340
+            ],
+            "searched_size": [
+              1320,
+              6170
+            ],
+            "circuit_ok": true
+          }
+        }
+      }
+    },
+    {
+      "slug": "124-10-12",
+      "n": 124,
+      "k": 10,
+      "d": 12,
+      "family": "2bga-coset",
+      "template": null,
+      "bare_schedule_label": "X-check term slots [5, 6, 1, 2, 3, 4], Z-check term slots [1, 0, 5, 3, 2, 4] over terms A_0..A_2, B_0..B_2",
+      "naive_sequential": {
+        "rounds": 2,
+        "cx_depth": 15,
+        "total_qubits": 248,
+        "per_round_layers": 17.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 6,
+        "d_circ_min_ub": 6,
+        "exact_both": true,
+        "tier": "C1",
+        "bases": {
+          "Z": {
+            "dmin": 6,
+            "dmax": 6,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 0.03,
+            "tier": "C1",
+            "full_size": [
+              248,
+              6843
+            ],
+            "searched_size": [
+              186,
+              1364
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 7,
+            "dmax": 7,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 0.097,
+            "tier": "C1",
+            "full_size": [
+              248,
+              6847
+            ],
+            "searched_size": [
+              186,
+              1364
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "optimized_bare": {
+        "rounds": 2,
+        "cx_depth": 7,
+        "total_qubits": 248,
+        "per_round_layers": 9.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 8,
+        "d_circ_min_ub": 9,
+        "exact_both": false,
+        "tier": "T0_interval",
+        "bases": {
+          "Z": {
+            "dmin": 8,
+            "dmax": 10,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 12.058,
+            "tier": "T0_interval",
+            "full_size": [
+              248,
+              7378
+            ],
+            "searched_size": [
+              186,
+              1364
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 9,
+            "dmax": 9,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 11.421,
+            "tier": "C1",
+            "full_size": [
+              248,
+              7440
+            ],
+            "searched_size": [
+              186,
+              1364
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "flagged_interleaved": {
+        "rounds": 2,
+        "cx_depth": 7,
+        "total_qubits": 620,
+        "per_round_layers": 17.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 9,
+        "d_circ_min_ub": 12,
+        "exact_both": false,
+        "tier": "T0_interval",
+        "bases": {
+          "Z": {
+            "dmin": 9,
+            "dmax": 12,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 20.047,
+            "tier": "T0_interval",
+            "full_size": [
+              992,
+              12524
+            ],
+            "searched_size": [
+              558,
+              2480
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 9,
+            "dmax": 12,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 20.047,
+            "tier": "T0_interval",
+            "full_size": [
+              992,
+              12524
+            ],
+            "searched_size": [
+              558,
+              2480
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "board_circuit_verify_at_d": {
+        "eligible": true,
+        "ok": true,
+        "rounds": 12,
+        "earned": {
+          "X": {
+            "value": 12,
+            "tier": "upper_bound"
+          },
+          "Z": {
+            "value": 12,
+            "tier": "upper_bound"
+          },
+          "d_circ": {
+            "value": 12,
+            "tier": "upper_bound"
+          }
+        }
+      },
+      "full_rounds_d_exact": null
+    },
+    {
+      "slug": "160-8-14",
+      "n": 160,
+      "k": 8,
+      "d": 14,
+      "family": "2bga-coset",
+      "template": null,
+      "bare_schedule_label": "X-check term slots [3, 2, 4, 1, 5, 6], Z-check term slots [4, 2, 3, 5, 1, 0] over terms A_0..A_2, B_0..B_2",
+      "naive_sequential": {
+        "rounds": 2,
+        "cx_depth": 15,
+        "total_qubits": 320,
+        "per_round_layers": 17.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 8,
+        "d_circ_min_ub": 9,
+        "exact_both": false,
+        "tier": "T0_interval",
+        "bases": {
+          "Z": {
+            "dmin": 8,
+            "dmax": 9,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 12.04,
+            "tier": "T0_interval",
+            "full_size": [
+              320,
+              8815
+            ],
+            "searched_size": [
+              240,
+              1760
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 8,
+            "dmax": 9,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 12.04,
+            "tier": "T0_interval",
+            "full_size": [
+              320,
+              8851
+            ],
+            "searched_size": [
+              240,
+              1760
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "optimized_bare": {
+        "rounds": 2,
+        "cx_depth": 7,
+        "total_qubits": 320,
+        "per_round_layers": 9.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 9,
+        "d_circ_min_ub": 12,
+        "exact_both": false,
+        "tier": "T0_interval",
+        "bases": {
+          "Z": {
+            "dmin": 9,
+            "dmax": 12,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 12.027,
+            "tier": "T0_interval",
+            "full_size": [
+              320,
+              9600
+            ],
+            "searched_size": [
+              240,
+              1760
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 9,
+            "dmax": 12,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 12.041,
+            "tier": "T0_interval",
+            "full_size": [
+              320,
+              9520
+            ],
+            "searched_size": [
+              240,
+              1760
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "flagged_interleaved": {
+        "rounds": 2,
+        "cx_depth": 7,
+        "total_qubits": 800,
+        "per_round_layers": 17.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 9,
+        "d_circ_min_ub": 14,
+        "exact_both": false,
+        "tier": "T0_interval",
+        "bases": {
+          "Z": {
+            "dmin": 9,
+            "dmax": 14,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 20.076,
+            "tier": "T0_interval",
+            "full_size": [
+              1280,
+              16160
+            ],
+            "searched_size": [
+              720,
+              3200
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 9,
+            "dmax": 14,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 20.049,
+            "tier": "T0_interval",
+            "full_size": [
+              1280,
+              16160
+            ],
+            "searched_size": [
+              720,
+              3200
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "board_circuit_verify_at_d": {
+        "eligible": true,
+        "ok": true,
+        "rounds": 14,
+        "earned": {
+          "X": {
+            "value": 14,
+            "tier": "upper_bound"
+          },
+          "Z": {
+            "value": 14,
+            "tier": "upper_bound"
+          },
+          "d_circ": {
+            "value": 14,
+            "tier": "upper_bound"
+          }
+        }
+      },
+      "full_rounds_d_exact": null
+    },
+    {
+      "slug": "252-28-13",
+      "n": 252,
+      "k": 28,
+      "d": 13,
+      "family": "pair-partition-cpm",
+      "template": "f8x18_a",
+      "bare_schedule_label": "base_lifted_f8x18_a_s2",
+      "naive_sequential": {
+        "rounds": 2,
+        "cx_depth": 15,
+        "total_qubits": 476,
+        "per_round_layers": 17.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 8,
+        "d_circ_min_ub": 8,
+        "exact_both": true,
+        "tier": "C1",
+        "bases": {
+          "Z": {
+            "dmin": 8,
+            "dmax": 8,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 1.586,
+            "tier": "C1",
+            "full_size": [
+              448,
+              12032
+            ],
+            "searched_size": [
+              336,
+              2492
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 8,
+            "dmax": 8,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 2.239,
+            "tier": "C1",
+            "full_size": [
+              448,
+              12032
+            ],
+            "searched_size": [
+              336,
+              2492
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "optimized_bare": {
+        "rounds": 2,
+        "cx_depth": 8,
+        "total_qubits": 476,
+        "per_round_layers": 10.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 9,
+        "d_circ_min_ub": 9,
+        "exact_both": false,
+        "tier": "T0_interval",
+        "bases": {
+          "Z": {
+            "dmin": 9,
+            "dmax": 9,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 10.406,
+            "tier": "C1",
+            "full_size": [
+              448,
+              13258
+            ],
+            "searched_size": [
+              336,
+              2492
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 9,
+            "dmax": 10,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 12.058,
+            "tier": "T0_interval",
+            "full_size": [
+              448,
+              13202
+            ],
+            "searched_size": [
+              336,
+              2492
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "flagged_interleaved": {
+        "rounds": 2,
+        "cx_depth": 8,
+        "total_qubits": 1148,
+        "per_round_layers": 20.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 9,
+        "d_circ_min_ub": 13,
+        "exact_both": false,
+        "tier": "T0_interval",
+        "bases": {
+          "Z": {
+            "dmin": 9,
+            "dmax": 13,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 20.072,
+            "tier": "T0_interval",
+            "full_size": [
+              1792,
+              22316
+            ],
+            "searched_size": [
+              1008,
+              4508
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 9,
+            "dmax": 13,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 20.116,
+            "tier": "T0_interval",
+            "full_size": [
+              1792,
+              22302
+            ],
+            "searched_size": [
+              1008,
+              4508
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "board_circuit_verify_at_d": {
+        "eligible": false,
+        "ok": null,
+        "reason": "n=252 > MAX_CIRCUIT_N=200"
+      },
+      "full_rounds_d_exact": null
+    },
+    {
+      "slug": "252-36-12",
+      "n": 252,
+      "k": 36,
+      "d": 12,
+      "family": "pair-partition-cpm",
+      "template": "keller_518",
+      "bare_schedule_label": "base_lifted_keller_518_s2",
+      "naive_sequential": {
+        "rounds": 2,
+        "cx_depth": 14,
+        "total_qubits": 468,
+        "per_round_layers": 16.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 7,
+        "d_circ_min_ub": 7,
+        "exact_both": true,
+        "tier": "C1",
+        "bases": {
+          "Z": {
+            "dmin": 7,
+            "dmax": 7,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 0.183,
+            "tier": "C1",
+            "full_size": [
+              432,
+              11470
+            ],
+            "searched_size": [
+              324,
+              2412
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 8,
+            "dmax": 8,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 1.59,
+            "tier": "C1",
+            "full_size": [
+              432,
+              11490
+            ],
+            "searched_size": [
+              324,
+              2412
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "optimized_bare": {
+        "rounds": 2,
+        "cx_depth": 7,
+        "total_qubits": 468,
+        "per_round_layers": 9.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 8,
+        "d_circ_min_ub": 9,
+        "exact_both": false,
+        "tier": "T0_interval",
+        "bases": {
+          "Z": {
+            "dmin": 8,
+            "dmax": 9,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 12.126,
+            "tier": "T0_interval",
+            "full_size": [
+              432,
+              12402
+            ],
+            "searched_size": [
+              324,
+              2412
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 9,
+            "dmax": 9,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 8.388,
+            "tier": "C1",
+            "full_size": [
+              432,
+              12618
+            ],
+            "searched_size": [
+              324,
+              2412
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "flagged_interleaved": {
+        "rounds": 2,
+        "cx_depth": 7,
+        "total_qubits": 1116,
+        "per_round_layers": 17.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 9,
+        "d_circ_min_ub": 12,
+        "exact_both": false,
+        "tier": "T0_interval",
+        "bases": {
+          "Z": {
+            "dmin": 9,
+            "dmax": 12,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 20.074,
+            "tier": "T0_interval",
+            "full_size": [
+              1728,
+              21258
+            ],
+            "searched_size": [
+              972,
+              4356
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 9,
+            "dmax": 12,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 20.098,
+            "tier": "T0_interval",
+            "full_size": [
+              1728,
+              21384
+            ],
+            "searched_size": [
+              972,
+              4356
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "board_circuit_verify_at_d": {
+        "eligible": false,
+        "ok": null,
+        "reason": "n=252 > MAX_CIRCUIT_N=200"
+      },
+      "full_rounds_d_exact": null
+    },
+    {
+      "slug": "294-42-12",
+      "n": 294,
+      "k": 42,
+      "d": 12,
+      "family": "pair-partition-cpm",
+      "template": "keller_518",
+      "bare_schedule_label": "base_lifted_keller_518_s0",
+      "naive_sequential": {
+        "rounds": 2,
+        "cx_depth": 15,
+        "total_qubits": 546,
+        "per_round_layers": 17.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 8,
+        "d_circ_min_ub": 8,
+        "exact_both": true,
+        "tier": "C1",
+        "bases": {
+          "Z": {
+            "dmin": 8,
+            "dmax": 8,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 1.182,
+            "tier": "C1",
+            "full_size": [
+              504,
+              13385
+            ],
+            "searched_size": [
+              378,
+              2814
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 8,
+            "dmax": 8,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 1.139,
+            "tier": "C1",
+            "full_size": [
+              504,
+              13397
+            ],
+            "searched_size": [
+              378,
+              2814
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "optimized_bare": {
+        "rounds": 2,
+        "cx_depth": 7,
+        "total_qubits": 546,
+        "per_round_layers": 9.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 8,
+        "d_circ_min_ub": 8,
+        "exact_both": true,
+        "tier": "C1",
+        "bases": {
+          "Z": {
+            "dmin": 8,
+            "dmax": 8,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 0.765,
+            "tier": "C1",
+            "full_size": [
+              504,
+              15015
+            ],
+            "searched_size": [
+              378,
+              2814
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 8,
+            "dmax": 8,
+            "exact": true,
+            "rw_steps": 0,
+            "stop_code": "bounds",
+            "time_s": 1.66,
+            "tier": "C1",
+            "full_size": [
+              504,
+              14532
+            ],
+            "searched_size": [
+              378,
+              2814
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "flagged_interleaved": {
+        "rounds": 2,
+        "cx_depth": 7,
+        "total_qubits": 1302,
+        "per_round_layers": 17.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 9,
+        "d_circ_min_ub": 12,
+        "exact_both": false,
+        "tier": "T0_interval",
+        "bases": {
+          "Z": {
+            "dmin": 9,
+            "dmax": 12,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 20.147,
+            "tier": "T0_interval",
+            "full_size": [
+              2016,
+              25200
+            ],
+            "searched_size": [
+              1134,
+              5082
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 9,
+            "dmax": 12,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 20.091,
+            "tier": "T0_interval",
+            "full_size": [
+              2016,
+              24864
+            ],
+            "searched_size": [
+              1134,
+              5082
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "board_circuit_verify_at_d": {
+        "eligible": false,
+        "ok": null,
+        "reason": "n=294 > MAX_CIRCUIT_N=200"
+      },
+      "full_rounds_d_exact": null
+    },
+    {
+      "slug": "378-42-15",
+      "n": 378,
+      "k": 42,
+      "d": 15,
+      "family": "pair-partition-cpm",
+      "template": "f8x18_a",
+      "bare_schedule_label": "base_lifted_f8x18_a_s2",
+      "naive_sequential": {
+        "rounds": 2,
+        "cx_depth": 15,
+        "total_qubits": 714,
+        "per_round_layers": 17.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 8,
+        "d_circ_min_ub": 10,
+        "exact_both": false,
+        "tier": "T0_interval",
+        "bases": {
+          "Z": {
+            "dmin": 8,
+            "dmax": 10,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 12.1,
+            "tier": "T0_interval",
+            "full_size": [
+              672,
+              18008
+            ],
+            "searched_size": [
+              504,
+              3738
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 8,
+            "dmax": 10,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 12.095,
+            "tier": "T0_interval",
+            "full_size": [
+              672,
+              17992
+            ],
+            "searched_size": [
+              504,
+              3738
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "optimized_bare": {
+        "rounds": 2,
+        "cx_depth": 8,
+        "total_qubits": 714,
+        "per_round_layers": 10.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 8,
+        "d_circ_min_ub": 10,
+        "exact_both": false,
+        "tier": "T0_interval",
+        "bases": {
+          "Z": {
+            "dmin": 8,
+            "dmax": 10,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 12.068,
+            "tier": "T0_interval",
+            "full_size": [
+              672,
+              19887
+            ],
+            "searched_size": [
+              504,
+              3738
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 8,
+            "dmax": 11,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 12.102,
+            "tier": "T0_interval",
+            "full_size": [
+              672,
+              19803
+            ],
+            "searched_size": [
+              504,
+              3738
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "flagged_interleaved": {
+        "rounds": 2,
+        "cx_depth": 8,
+        "total_qubits": 1722,
+        "per_round_layers": 20.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 8,
+        "d_circ_min_ub": 15,
+        "exact_both": false,
+        "tier": "T0_interval",
+        "bases": {
+          "Z": {
+            "dmin": 8,
+            "dmax": 15,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 20.163,
+            "tier": "T0_interval",
+            "full_size": [
+              2688,
+              33474
+            ],
+            "searched_size": [
+              1512,
+              6762
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 8,
+            "dmax": 15,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 20.342,
+            "tier": "T0_interval",
+            "full_size": [
+              2688,
+              33453
+            ],
+            "searched_size": [
+              1512,
+              6762
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "board_circuit_verify_at_d": {
+        "eligible": false,
+        "ok": null,
+        "reason": "n=378 > MAX_CIRCUIT_N=200"
+      },
+      "full_rounds_d_exact": null
+    },
+    {
+      "slug": "448-56-15",
+      "n": 448,
+      "k": 56,
+      "d": 15,
+      "family": "pair-partition-cpm",
+      "template": "t7x16_b",
+      "bare_schedule_label": "base_lifted_t7x16_b_s0",
+      "naive_sequential": {
+        "rounds": 2,
+        "cx_depth": 16,
+        "total_qubits": 840,
+        "per_round_layers": 18.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 8,
+        "d_circ_min_ub": 10,
+        "exact_both": false,
+        "tier": "T0_interval",
+        "bases": {
+          "Z": {
+            "dmin": 8,
+            "dmax": 10,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 12.355,
+            "tier": "T0_interval",
+            "full_size": [
+              784,
+              20939
+            ],
+            "searched_size": [
+              588,
+              4368
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 8,
+            "dmax": 10,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 12.438,
+            "tier": "T0_interval",
+            "full_size": [
+              784,
+              20956
+            ],
+            "searched_size": [
+              588,
+              4368
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "optimized_bare": {
+        "rounds": 2,
+        "cx_depth": 7,
+        "total_qubits": 840,
+        "per_round_layers": 9.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 8,
+        "d_circ_min_ub": 10,
+        "exact_both": false,
+        "tier": "T0_interval",
+        "bases": {
+          "Z": {
+            "dmin": 8,
+            "dmax": 10,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 12.448,
+            "tier": "T0_interval",
+            "full_size": [
+              784,
+              22932
+            ],
+            "searched_size": [
+              588,
+              4368
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 8,
+            "dmax": 11,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 12.676,
+            "tier": "T0_interval",
+            "full_size": [
+              784,
+              22820
+            ],
+            "searched_size": [
+              588,
+              4368
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "flagged_interleaved": {
+        "rounds": 2,
+        "cx_depth": 7,
+        "total_qubits": 2016,
+        "per_round_layers": 17.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 9,
+        "d_circ_min_ub": 15,
+        "exact_both": false,
+        "tier": "T0_interval",
+        "bases": {
+          "Z": {
+            "dmin": 9,
+            "dmax": 15,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 20.226,
+            "tier": "T0_interval",
+            "full_size": [
+              3136,
+              38948
+            ],
+            "searched_size": [
+              1764,
+              7896
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 9,
+            "dmax": 15,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 20.21,
+            "tier": "T0_interval",
+            "full_size": [
+              3136,
+              38892
+            ],
+            "searched_size": [
+              1764,
+              7896
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "board_circuit_verify_at_d": {
+        "eligible": false,
+        "ok": null,
+        "reason": "n=448 > MAX_CIRCUIT_N=200"
+      },
+      "full_rounds_d_exact": null
+    },
+    {
+      "slug": "512-64-16",
+      "n": 512,
+      "k": 64,
+      "d": 16,
+      "family": "pair-partition-cpm",
+      "template": "t7x16_b",
+      "bare_schedule_label": "base_lifted_t7x16_b_s0",
+      "naive_sequential": {
+        "rounds": 2,
+        "cx_depth": 16,
+        "total_qubits": 960,
+        "per_round_layers": 18.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 8,
+        "d_circ_min_ub": 10,
+        "exact_both": false,
+        "tier": "T0_interval",
+        "bases": {
+          "Z": {
+            "dmin": 8,
+            "dmax": 10,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 12.184,
+            "tier": "T0_interval",
+            "full_size": [
+              896,
+              23940
+            ],
+            "searched_size": [
+              672,
+              4992
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 8,
+            "dmax": 10,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 12.144,
+            "tier": "T0_interval",
+            "full_size": [
+              896,
+              23936
+            ],
+            "searched_size": [
+              672,
+              4992
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "optimized_bare": {
+        "rounds": 2,
+        "cx_depth": 7,
+        "total_qubits": 960,
+        "per_round_layers": 9.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 8,
+        "d_circ_min_ub": 10,
+        "exact_both": false,
+        "tier": "T0_interval",
+        "bases": {
+          "Z": {
+            "dmin": 8,
+            "dmax": 10,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 12.145,
+            "tier": "T0_interval",
+            "full_size": [
+              896,
+              26208
+            ],
+            "searched_size": [
+              672,
+              4992
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 8,
+            "dmax": 11,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 12.15,
+            "tier": "T0_interval",
+            "full_size": [
+              896,
+              26080
+            ],
+            "searched_size": [
+              672,
+              4992
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "flagged_interleaved": {
+        "rounds": 2,
+        "cx_depth": 7,
+        "total_qubits": 2304,
+        "per_round_layers": 17.0,
+        "circuit_ok": true,
+        "d_circ_min_lb": 9,
+        "d_circ_min_ub": 16,
+        "exact_both": false,
+        "tier": "T0_interval",
+        "bases": {
+          "Z": {
+            "dmin": 9,
+            "dmax": 16,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 20.189,
+            "tier": "T0_interval",
+            "full_size": [
+              3584,
+              44512
+            ],
+            "searched_size": [
+              2016,
+              9024
+            ],
+            "circuit_ok": true
+          },
+          "X": {
+            "dmin": 9,
+            "dmax": 16,
+            "exact": false,
+            "rw_steps": 0,
+            "stop_code": "timeout",
+            "time_s": 20.257,
+            "tier": "T0_interval",
+            "full_size": [
+              3584,
+              44448
+            ],
+            "searched_size": [
+              2016,
+              9024
+            ],
+            "circuit_ok": true
+          }
+        }
+      },
+      "board_circuit_verify_at_d": {
+        "eligible": false,
+        "ok": null,
+        "reason": "n=512 > MAX_CIRCUIT_N=200"
+      },
+      "full_rounds_d_exact": null
+    }
+  ]
+}

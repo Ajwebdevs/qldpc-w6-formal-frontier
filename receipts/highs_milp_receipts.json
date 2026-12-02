@@ -1,0 +1,639 @@
+{
+  "schema": "highs-milp-receipts/1",
+  "audit_date": "2026-12-01",
+  "certifier_script": "qldpc-challenge/verify/certify.py",
+  "benchmark_repo_commit": "43875887d1a48bf4269c63d74020e684a57dd21f",
+  "python_binary": "Documents/Research/calibration-experiments/venv/bin/python3",
+  "solver": "scipy/HiGHS MILP",
+  "summary": {
+    "total_codes": 14,
+    "d_exact_true_count": 3,
+    "d_exact_true_slugs": [
+      "90-10-8",
+      "108-12-8",
+      "112-14-8"
+    ],
+    "refuted_count": 0,
+    "refuted_slugs": [],
+    "time_limit_upper_bound_count": 11,
+    "time_limit_upper_bound_slugs": [
+      "124-10-12",
+      "144-16-10",
+      "154-22-9",
+      "160-8-14",
+      "160-20-10",
+      "168-24-10",
+      "216-24-12",
+      "240-30-12",
+      "252-28-13",
+      "252-36-11",
+      "252-36-12"
+    ]
+  },
+  "results": [
+    {
+      "slug": "90-10-8",
+      "file": "90-10-8.json",
+      "tlim_per_generator_s": 20,
+      "exit_code": 0,
+      "wall_seconds": 85.488,
+      "d_exact": true,
+      "sides": {
+        "X": {
+          "value": 8,
+          "exact": true,
+          "note": "no logical < 8 exists"
+        },
+        "Z": {
+          "value": 8,
+          "exact": true,
+          "note": "no logical < 8 exists"
+        }
+      },
+      "raw_json": {
+        "name": "[[90,10,8]]",
+        "d": 8,
+        "solver": "scipy/HiGHS MILP",
+        "sides": {
+          "X": {
+            "value": 8,
+            "exact": true,
+            "note": "no logical < 8 exists"
+          },
+          "Z": {
+            "value": 8,
+            "exact": true,
+            "note": "no logical < 8 exists"
+          }
+        },
+        "d_exact": true
+      }
+    },
+    {
+      "slug": "108-12-8",
+      "file": "108-12-8.json",
+      "tlim_per_generator_s": 20,
+      "exit_code": 0,
+      "wall_seconds": 183.071,
+      "d_exact": true,
+      "sides": {
+        "X": {
+          "value": 8,
+          "exact": true,
+          "note": "no logical < 8 exists"
+        },
+        "Z": {
+          "value": 8,
+          "exact": true,
+          "note": "no logical < 8 exists"
+        }
+      },
+      "raw_json": {
+        "name": "[[108,12,8]]",
+        "d": 8,
+        "solver": "scipy/HiGHS MILP",
+        "sides": {
+          "X": {
+            "value": 8,
+            "exact": true,
+            "note": "no logical < 8 exists"
+          },
+          "Z": {
+            "value": 8,
+            "exact": true,
+            "note": "no logical < 8 exists"
+          }
+        },
+        "d_exact": true
+      }
+    },
+    {
+      "slug": "112-14-8",
+      "file": "112-14-8.json",
+      "tlim_per_generator_s": 20,
+      "exit_code": 0,
+      "wall_seconds": 322.366,
+      "d_exact": true,
+      "sides": {
+        "X": {
+          "value": 8,
+          "exact": true,
+          "note": "no logical < 8 exists"
+        },
+        "Z": {
+          "value": 8,
+          "exact": true,
+          "note": "no logical < 8 exists"
+        }
+      },
+      "raw_json": {
+        "name": "[[112,14,8]]",
+        "d": 8,
+        "solver": "scipy/HiGHS MILP",
+        "sides": {
+          "X": {
+            "value": 8,
+            "exact": true,
+            "note": "no logical < 8 exists"
+          },
+          "Z": {
+            "value": 8,
+            "exact": true,
+            "note": "no logical < 8 exists"
+          }
+        },
+        "d_exact": true
+      }
+    },
+    {
+      "slug": "124-10-12",
+      "file": "124-10-12.json",
+      "tlim_per_generator_s": 20,
+      "exit_code": 0,
+      "wall_seconds": 400.78,
+      "d_exact": false,
+      "sides": {
+        "X": {
+          "value": 12,
+          "exact": false,
+          "note": "time limit; remains upper bound"
+        },
+        "Z": {
+          "value": 12,
+          "exact": false,
+          "note": "time limit; remains upper bound"
+        }
+      },
+      "raw_json": {
+        "name": "[[124,10,12]]",
+        "d": 12,
+        "solver": "scipy/HiGHS MILP",
+        "sides": {
+          "X": {
+            "value": 12,
+            "exact": false,
+            "note": "time limit; remains upper bound"
+          },
+          "Z": {
+            "value": 12,
+            "exact": false,
+            "note": "time limit; remains upper bound"
+          }
+        },
+        "d_exact": false
+      }
+    },
+    {
+      "slug": "144-16-10",
+      "file": "144-16-10.json",
+      "tlim_per_generator_s": 5,
+      "exit_code": 0,
+      "wall_seconds": 160.793,
+      "d_exact": false,
+      "sides": {
+        "X": {
+          "value": 10,
+          "exact": false,
+          "note": "time limit; remains upper bound"
+        },
+        "Z": {
+          "value": 10,
+          "exact": false,
+          "note": "time limit; remains upper bound"
+        }
+      },
+      "raw_json": {
+        "name": "[[144,16,10]]",
+        "d": 10,
+        "solver": "scipy/HiGHS MILP",
+        "sides": {
+          "X": {
+            "value": 10,
+            "exact": false,
+            "note": "time limit; remains upper bound"
+          },
+          "Z": {
+            "value": 10,
+            "exact": false,
+            "note": "time limit; remains upper bound"
+          }
+        },
+        "d_exact": false
+      }
+    },
+    {
+      "slug": "154-22-9",
+      "file": "154-22-9.json",
+      "tlim_per_generator_s": 15,
+      "exit_code": 0,
+      "wall_seconds": 660.947,
+      "d_exact": false,
+      "sides": {
+        "X": {
+          "value": 9,
+          "exact": false,
+          "note": "time limit; remains upper bound"
+        },
+        "Z": {
+          "value": 9,
+          "exact": false,
+          "note": "time limit; remains upper bound"
+        }
+      },
+      "raw_json": {
+        "name": "[[154,22,9]]",
+        "d": 9,
+        "solver": "scipy/HiGHS MILP",
+        "sides": {
+          "X": {
+            "value": 9,
+            "exact": false,
+            "note": "time limit; remains upper bound"
+          },
+          "Z": {
+            "value": 9,
+            "exact": false,
+            "note": "time limit; remains upper bound"
+          }
+        },
+        "d_exact": false
+      }
+    },
+    {
+      "slug": "160-8-14",
+      "file": "160-8-14.json",
+      "tlim_per_generator_s": 20,
+      "exit_code": 0,
+      "wall_seconds": 321.056,
+      "d_exact": false,
+      "sides": {
+        "X": {
+          "value": 14,
+          "exact": false,
+          "note": "time limit; remains upper bound"
+        },
+        "Z": {
+          "value": 14,
+          "exact": false,
+          "note": "time limit; remains upper bound"
+        }
+      },
+      "raw_json": {
+        "name": "[[160,8,14]]",
+        "d": 14,
+        "solver": "scipy/HiGHS MILP",
+        "sides": {
+          "X": {
+            "value": 14,
+            "exact": false,
+            "note": "time limit; remains upper bound"
+          },
+          "Z": {
+            "value": 14,
+            "exact": false,
+            "note": "time limit; remains upper bound"
+          }
+        },
+        "d_exact": false
+      }
+    },
+    {
+      "slug": "160-20-10",
+      "file": "160-20-10.json",
+      "tlim_per_generator_s": 3.5,
+      "exit_code": 0,
+      "wall_seconds": 140.833,
+      "d_exact": false,
+      "sides": {
+        "X": {
+          "value": 10,
+          "exact": false,
+          "note": "time limit; remains upper bound"
+        },
+        "Z": {
+          "value": 10,
+          "exact": false,
+          "note": "time limit; remains upper bound"
+        }
+      },
+      "raw_json": {
+        "name": "[[160,20,10]]",
+        "d": 10,
+        "solver": "scipy/HiGHS MILP",
+        "sides": {
+          "X": {
+            "value": 10,
+            "exact": false,
+            "note": "time limit; remains upper bound"
+          },
+          "Z": {
+            "value": 10,
+            "exact": false,
+            "note": "time limit; remains upper bound"
+          }
+        },
+        "d_exact": false
+      }
+    },
+    {
+      "slug": "168-24-10",
+      "file": "168-24-10.json",
+      "tlim_per_generator_s": 3,
+      "exit_code": 0,
+      "wall_seconds": 144.846,
+      "d_exact": false,
+      "sides": {
+        "X": {
+          "value": 10,
+          "exact": false,
+          "note": "time limit; remains upper bound"
+        },
+        "Z": {
+          "value": 10,
+          "exact": false,
+          "note": "time limit; remains upper bound"
+        }
+      },
+      "raw_json": {
+        "name": "[[168,24,10]]",
+        "d": 10,
+        "solver": "scipy/HiGHS MILP",
+        "sides": {
+          "X": {
+            "value": 10,
+            "exact": false,
+            "note": "time limit; remains upper bound"
+          },
+          "Z": {
+            "value": 10,
+            "exact": false,
+            "note": "time limit; remains upper bound"
+          }
+        },
+        "d_exact": false
+      }
+    },
+    {
+      "slug": "216-24-12",
+      "file": "216-24-12.json",
+      "tlim_per_generator_s": 2.5,
+      "exit_code": 0,
+      "wall_seconds": 143.46,
+      "d_exact": false,
+      "sides": {
+        "X": {
+          "value": 12,
+          "exact": false,
+          "note": "time limit; remains upper bound"
+        },
+        "Z": {
+          "value": 12,
+          "exact": false,
+          "note": "time limit; remains upper bound"
+        }
+      },
+      "raw_json": {
+        "name": "[[216,24,12]]",
+        "d": 12,
+        "solver": "scipy/HiGHS MILP",
+        "sides": {
+          "X": {
+            "value": 12,
+            "exact": false,
+            "note": "time limit; remains upper bound"
+          },
+          "Z": {
+            "value": 12,
+            "exact": false,
+            "note": "time limit; remains upper bound"
+          }
+        },
+        "d_exact": false
+      }
+    },
+    {
+      "slug": "240-30-12",
+      "file": "240-30-12.json",
+      "tlim_per_generator_s": 2,
+      "exit_code": 0,
+      "wall_seconds": 139.659,
+      "d_exact": false,
+      "sides": {
+        "X": {
+          "value": 12,
+          "exact": false,
+          "note": "time limit; remains upper bound"
+        },
+        "Z": {
+          "value": 12,
+          "exact": false,
+          "note": "time limit; remains upper bound"
+        }
+      },
+      "raw_json": {
+        "name": "[[240,30,12]]",
+        "d": 12,
+        "solver": "scipy/HiGHS MILP",
+        "sides": {
+          "X": {
+            "value": 12,
+            "exact": false,
+            "note": "time limit; remains upper bound"
+          },
+          "Z": {
+            "value": 12,
+            "exact": false,
+            "note": "time limit; remains upper bound"
+          }
+        },
+        "d_exact": false
+      }
+    },
+    {
+      "slug": "252-28-13",
+      "file": "252-28-13.json",
+      "tlim_per_generator_s": 2,
+      "exit_code": 0,
+      "wall_seconds": 131.917,
+      "d_exact": false,
+      "sides": {
+        "X": {
+          "value": 13,
+          "exact": false,
+          "note": "time limit; remains upper bound"
+        },
+        "Z": {
+          "value": 13,
+          "exact": false,
+          "note": "time limit; remains upper bound"
+        }
+      },
+      "raw_json": {
+        "name": "[[252,28,13]]",
+        "d": 13,
+        "solver": "scipy/HiGHS MILP",
+        "sides": {
+          "X": {
+            "value": 13,
+            "exact": false,
+            "note": "time limit; remains upper bound"
+          },
+          "Z": {
+            "value": 13,
+            "exact": false,
+            "note": "time limit; remains upper bound"
+          }
+        },
+        "d_exact": false
+      }
+    },
+    {
+      "slug": "252-36-11",
+      "file": "252-36-11.json",
+      "tlim_per_generator_s": 2,
+      "exit_code": 0,
+      "wall_seconds": 168.646,
+      "d_exact": false,
+      "sides": {
+        "X": {
+          "value": 11,
+          "exact": false,
+          "note": "time limit; remains upper bound"
+        },
+        "Z": {
+          "value": 11,
+          "exact": false,
+          "note": "time limit; remains upper bound"
+        }
+      },
+      "raw_json": {
+        "name": "[[252,36,11]]",
+        "d": 11,
+        "solver": "scipy/HiGHS MILP",
+        "sides": {
+          "X": {
+            "value": 11,
+            "exact": false,
+            "note": "time limit; remains upper bound"
+          },
+          "Z": {
+            "value": 11,
+            "exact": false,
+            "note": "time limit; remains upper bound"
+          }
+        },
+        "d_exact": false
+      }
+    },
+    {
+      "slug": "252-36-12",
+      "file": "252-36-12.json",
+      "tlim_per_generator_s": 2,
+      "exit_code": 0,
+      "wall_seconds": 160.762,
+      "d_exact": false,
+      "sides": {
+        "X": {
+          "value": 12,
+          "exact": false,
+          "note": "time limit; remains upper bound"
+        },
+        "Z": {
+          "value": 12,
+          "exact": false,
+          "note": "time limit; remains upper bound"
+        }
+      },
+      "raw_json": {
+        "name": "[[252,36,12]]",
+        "d": 12,
+        "solver": "scipy/HiGHS MILP",
+        "sides": {
+          "X": {
+            "value": 12,
+            "exact": false,
+            "note": "time limit; remains upper bound"
+          },
+          "Z": {
+            "value": 12,
+            "exact": false,
+            "note": "time limit; remains upper bound"
+          }
+        },
+        "d_exact": false
+      }
+    }
+  ],
+  "single_generator_30s_probes": [
+    {
+      "slug": "124-10-12",
+      "side": "X",
+      "generator_index": 0,
+      "cap": 11,
+      "tlim_s": 30.0,
+      "wall_seconds": 30.012,
+      "status": 1,
+      "success": false,
+      "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "fun": null,
+      "mip_dual_bound": null,
+      "mip_node_count": null
+    },
+    {
+      "slug": "144-16-10",
+      "side": "X",
+      "generator_index": 0,
+      "cap": 9,
+      "tlim_s": 30.0,
+      "wall_seconds": 30.006,
+      "status": 1,
+      "success": false,
+      "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "fun": null,
+      "mip_dual_bound": null,
+      "mip_node_count": null
+    },
+    {
+      "slug": "160-8-14",
+      "side": "X",
+      "generator_index": 0,
+      "cap": 13,
+      "tlim_s": 30.0,
+      "wall_seconds": 30.013,
+      "status": 1,
+      "success": false,
+      "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "fun": null,
+      "mip_dual_bound": null,
+      "mip_node_count": null
+    },
+    {
+      "slug": "252-28-13",
+      "side": "X",
+      "generator_index": 0,
+      "cap": 12,
+      "tlim_s": 30.0,
+      "wall_seconds": 30.008,
+      "status": 1,
+      "success": false,
+      "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "fun": null,
+      "mip_dual_bound": null,
+      "mip_node_count": null
+    },
+    {
+      "slug": "252-36-12",
+      "side": "X",
+      "generator_index": 0,
+      "cap": 11,
+      "tlim_s": 30.0,
+      "wall_seconds": 30.014,
+      "status": 1,
+      "success": false,
+      "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "fun": null,
+      "mip_dual_bound": null,
+      "mip_node_count": null
+    }
+  ]
+}

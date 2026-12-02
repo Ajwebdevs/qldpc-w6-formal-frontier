@@ -1,0 +1,81 @@
+import CampaignQldpcW6.CssSpec
+import CampaignQldpcW6.BreakthroughLift
+namespace CampaignQldpcW6.Cert90
+set_option maxRecDepth 4096
+open FoundryCore.Gf2Core CampaignQldpcW6.CssSpec CampaignQldpcW6.BreakthroughLift
+def description : String := "Zero-cheat Lean 4 pure-kernel certificate for [[90, 10, 8]] weight-6 breakthrough CSS code (f8x18_a Z5 coeffs=(1,4,2,3,2))."
+def cert90Hx : List (List Nat) := buildBtChecks templateF8x18a false 5 1 4 2 3 2
+def cert90Hz : List (List Nat) := buildBtChecks templateF8x18a true 5 1 4 2 3 2
+def cert90RankX : BitRankCertificate :=
+  { pivots := [
+    0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21,
+    22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39
+  ], basis := [
+    0x391daff180ffd0000000001, 0x323bdbe309bfb0000000002, 0x2667b7e6133f70000000004, 0xecf6bec263ef0000000008, 0x1d8ed7f8447fe0000000010,
+    0x7b8e98d7eb930000000020, 0xd71d71af57270000000040, 0x18f32e35eae6e0000000080, 0x31e6586bdd8fc0000000100, 0x23dc34d6bb5d90000000200,
+    0x3829250422a9b0000000400, 0x3242ca08451370000000800, 0x268514308264f0000001000, 0xf0a28410c8be0000002000, 0x1c14d0821155d0000004000,
+    0x2e27b7e6123770000008000, 0x1e4f6bec242ef0000010000, 0x3c8ed7f8405fe0000020000, 0x3b0daff180bdd0000040000, 0x361bdbe3093bb0000080000,
+    0x82081010000100000, 0x104102020000200000, 0x208200240000400000, 0x30400480000800000, 0x41800900001000000,
+    0x10008082491010002000000, 0x20010104922020004000000, 0x20202082c0240008000000, 0x4040030504480010000000, 0x8080041a08900020000000,
+    0x1e327e456a8210040000000, 0x3c647caad50420080000000, 0x3ac87d54aa4840100000000, 0x3780fe895c9080200000000, 0x2f117d32b16100400000000,
+    0x2f133d12b06100800000000, 0x1e367a05688211000000000, 0x3c6c742ad10422000000000, 0x3ac8ec54aa0844000000000, 0x3781dc895c1088000000000
+  ],
+    basisFromRows := [
+    0x66344d7124, 0xc46a8ae648, 0x88d705ccb0, 0x19ac1b1d41, 0x331a26ba82, 0x7fc6a1d08b, 0xf7cd432516,
+    0xefd8964a0d, 0xdff12c143a, 0xbfe258a855, 0x8a4090801, 0x110a029002, 0x2214052004, 0x44280a4008,
+    0x8052048410, 0x88d705cc30, 0x19ac1b1c41, 0x331a26b882, 0x66344d7104, 0xc46a8ae608, 0x2000000,
+    0x4000000, 0x8000000, 0x10000000, 0x20000000, 0x2008000, 0x4010000, 0x8020000,
+    0x10040000, 0x20080000, 0xcccc836a09, 0x99d9065432, 0x3bb01c2c45, 0x772228d88a, 0xe64641b514,
+    0xe64741b514, 0xcccc936a09, 0x99d9265432, 0x3bb05c2c45, 0x7722a8d88a
+  ], rowsFromBasis := [
+    0x800008401, 0x1000010802, 0x2000021004, 0x4000042008, 0x8000084010, 0x40001, 0x80002,
+    0x8004, 0x10008, 0x20010, 0x42080400, 0x84008800, 0x108011000, 0x210022000,
+    0x420044000, 0x2100000, 0x4200000, 0x8400000, 0x10800000, 0x21000000, 0x1040000000,
+    0x2080000000, 0x4100000000, 0x8200000000, 0xc00000000, 0x100000, 0x200000, 0x400000,
+    0x800000, 0x1000000, 0x8000000420, 0x800000840, 0x1000001080, 0x2000002100, 0x4000004200,
+    0xa0000041, 0x102000082, 0x204000104, 0x408000208, 0x50000030
+  ] }
+def cert90RankZ : BitRankCertificate :=
+  { pivots := [
+    0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21,
+    22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39
+  ], basis := [
+    0x3c669b58d5dd90000000001, 0x3acd32b1abf930000000002, 0x378ae1635fb270000000004, 0x2f15c6c6b766e0000000008, 0x1e3b0dac6ecfc0000000010,
+    0x1995bcdf323bf0000000020, 0x313b799f6437f0000000040, 0x2276f71fc06ff0000000080, 0x6ed6e3f889ff0000000100, 0xdcadc7f193df0000000200,
+    0x4fd6e3f809fe0000000400, 0x9eadc7f093dd0000000800, 0x11d5bcdf123bb0000001000, 0x21bb799f243770000002000, 0x376f71f406ef0000004000,
+    0x5951608907c90000008000, 0x93a283028bb20000010000, 0x1074d041513650000020000, 0x20e92482a22ea0000040000, 0x3c2c9044c1f40000080000,
+    0x10008300d0900000100000, 0x101041125010000200000, 0x20208224a020000400000, 0x404104414240000800000, 0x800608828480001000000,
+    0x30010900002000000, 0x41021010004000000, 0x82042020008000000, 0x104004240010000000, 0x208008480020000000,
+    0x18fdc4a822d080040000000, 0x31eb8d5045a100080000000, 0x23d79a81834210100000000, 0x7bf31220e8420200000000, 0xd7ee244154840400000000,
+    0xd7fc245954840800000000, 0x18ff84aa2ad081000000000, 0x31ef895455a102000000000, 0x23df9289a34214000000000, 0x7bfa1324e8428000000000
+  ],
+    basisFromRows := [
+    0xf7e2a8d115, 0xefc741a60b, 0xdfcc934836, 0xbfd926144d, 0x7ff05c289a, 0x31ac4b70a8, 0x631a86e550,
+    0xc6350d4e81, 0x8c6a1a9d22, 0x18d625ba44, 0x8c6a1a9c22, 0x18d625b844, 0x31ac4b7088, 0x631a86e510,
+    0xc6350d4e01, 0x8424090401, 0x84a028802, 0x1094051004, 0x21280a2008, 0x421204c010, 0x2008000,
+    0x4010000, 0x8020000, 0x10040000, 0x20080000, 0x2000000, 0x4000000, 0x8000000,
+    0x10000000, 0x20000000, 0x39e258e88a, 0x7386a1d514, 0xe70d432e09, 0xce58965832, 0x9cf12c3445,
+    0x9cf02c3445, 0x39e248e88a, 0x738681d514, 0xe70d032e09, 0xce58165832
+  ], rowsFromBasis := [
+    0x40008420, 0x80010840, 0x100021080, 0x200042100, 0x400084200, 0x1020, 0x2040,
+    0x4080, 0x500, 0xa00, 0x8001080400, 0x800108800, 0x1000211000, 0x2000422000,
+    0x4000844000, 0x2100000, 0x4200000, 0x8400000, 0x10800000, 0x21000000, 0x1040000000,
+    0x2080000000, 0x4100000000, 0x8200000000, 0xc00000000, 0x2000000, 0x4000000, 0x8000000,
+    0x10000000, 0x20000000, 0x80008001, 0x100010002, 0x200020004, 0x400040008, 0x40080010,
+    0x800400041, 0x1000800082, 0x2001000104, 0x4000100208, 0x8000200030
+  ] }
+def cert90Witness : CompactCssWitness := { n := 90, k := 10, maxWeight := 6, hx := cert90Hx, hz := cert90Hz, rankXCert := cert90RankX, rankZCert := cert90RankZ }
+def cert90LogicalX : List Nat := [10, 19, 29, 30, 36, 40, 46, 53]
+def cert90LogicalZ : List Nat := [5, 8, 13, 28, 45, 50, 63, 72]
+theorem cert90_rows_and_weight_valid : isValidCompactRowsAndWeight cert90Witness = true := by decide
+theorem cert90_orthogonal : allPairsOrthogonalPacked 90 cert90Hx cert90Hz = true := by decide
+theorem cert90_zero_four_cycles : hasZeroFourCyclesPacked 90 cert90Hx = true ∧ hasZeroFourCyclesPacked 90 cert90Hz = true := by decide
+theorem cert90_rank_x_valid : verifyBitRowspaceBasis 90 cert90Hx cert90RankX.basis cert90RankX.pivots cert90RankX.basisFromRows cert90RankX.rowsFromBasis = true := by decide
+theorem cert90_rank_z_valid : verifyBitRowspaceBasis 90 cert90Hz cert90RankZ.basis cert90RankZ.pivots cert90RankZ.basisFromRows cert90RankZ.rowsFromBasis = true := by decide
+theorem cert90_dimension_sum : (cert90RankX.basis.length + cert90RankZ.basis.length + 10 == 90) = true := by decide
+theorem cert90_css_parameters_valid : isValidCompactCssParameters cert90Witness = true := assemble_compact_css_valid cert90Witness cert90_rows_and_weight_valid cert90_orthogonal cert90_rank_x_valid cert90_rank_z_valid cert90_dimension_sum
+theorem cert90_weight_le_six : maxSupportWeight cert90Hx ≤ 6 ∧ maxSupportWeight cert90Hz ≤ 6 := valid_compact_css_implies_weight_bound cert90Witness cert90_css_parameters_valid
+theorem cert90_dimension_exact : cert90RankX.basis.length + cert90RankZ.basis.length + 10 = 90 := valid_compact_css_implies_dimension cert90Witness cert90_css_parameters_valid
+theorem cert90_logical_x_nontrivial : isNontrivialCompactLogical 90 cert90LogicalX cert90Hz cert90RankX = true := by decide
+theorem cert90_logical_z_nontrivial : isNontrivialCompactLogical 90 cert90LogicalZ cert90Hx cert90RankZ = true := by decide
+end CampaignQldpcW6.Cert90

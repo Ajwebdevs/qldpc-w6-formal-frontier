@@ -1,0 +1,31 @@
+=== WEIGHT-6 n <= 1000 DUAL-EXACT T2 RECEIPTS ===
+Date: 2026-12-02
+Target: Weight <= 6 CSS leaderboard (beating [[768,98,18]], kd^2/n = 41.3438).
+
+[CROWN ENTRY]
+Code: [[882, 98, 20]] (w = 6, c_4 = 0 on both X and Z, Tanner girth 6, connected)
+kd^2/n = 98 * 20^2 / 882 = 44.444444 (+3.1007 / +7.50% above 41.3438)
+Template: Original 8x18 Z=pi(X) minimum-pair zero-(2,2) template opt8_2_p1 (permanent bound = 30, b_1 = 4, cyclic lift P = 49)
+Export path: codes/882-98-20.json
+SHA-256: ae75e78c8e85f025429378ff26860901225e8e0245db586e3c9611fba5ed49cb
+Board fingerprint: c2c3dd3ee8bea07a (signature: 6324b86e4351d42d)
+
+[EXACT SOLVER 1: dist-m4ri v0.17.5 method=2 (zero dmax hint, rw_steps=0, 14 threads)]
+X-side (d_X = 20 EXACT):
+  Command: dist_m4ri method=2 finH=cert882_hz.mtx finG=cert882_hx.mtx outC=cert882_wx.nz threads=14 timeout=600
+  Output: 20 20 0
+  Timings: w=17 (13.979s), w=18 (45.273s), w=19 (134.970s) -> dmin=20 proven in 194.222s; 1372 weight-20 X-logicals enumerated in 597.894s.
+Z-side (d_Z = 20 EXACT):
+  Command: dist_m4ri method=2 finH=cert882_hx.mtx finG=cert882_hz.mtx outC=cert882_wz.nz threads=14 timeout=600
+  Output: 20 20 0
+  Timings: w=17 (18.116s), w=18 (46.051s), w=19 (153.911s) -> dmin=20 proven in 218.078s; 1139 weight-20 Z-logicals found.
+
+[EXACT SOLVER 2: Standalone C++23 ARM64 NEON 1024-bit sym=0 B&B (verify/cpp/w6_exact_cert1024.cpp --no-sym, 14 threads)]
+Command: ./build/w6_exact_cert1024 --no-sym --json codes/882-98-20.json --threads 14 --max-sec 900 --max-nodes 500000000000
+Output: file=882-98-20.json n=882 k=98 opp_x_k=98 opp_z_k=98 w_max=6 fc_x=0 fc_z=0 ortho=1 sym=0 exact_x=1 exact_z=1 d_x=20 d_z=20 lb_x=20 lb_z=20 nodes_x=4778662992 nodes_z=4271418428 wx_ok=1 wz_ok=1 sec=146.386 wx=[2,58,205,256,306,325,401,455,474,502,521,523,572,613,643,693,725,787,839,858] wz=[2,56,58,203,301,347,352,377,396,426,450,548,567,633,663,763,780,788,807,859]
+
+[OFFICIAL LIVE-BOARD GATES]
+1. check_codes_format.py: codes format ok (1 file checked)
+2. check_authorship.py --author Ajwebdevs: ok (PR author @ajwebdevs is listed)
+3. qldpc_verify.py: ok=true (n=882, k=98, rank_HX=392, rank_HZ=392, max_check_weight=6, tanner_girth=(6,6), css_commutation=true, distance_not_refuted=true 8000 RIS trials)
+4. validate_candidate.py: passed=true, board_advancing=true, dominated_by=[], advances_by=["d","k","n"], exact_duplicate_of=null, wl_equivalent_of=null, d_only_gain=false

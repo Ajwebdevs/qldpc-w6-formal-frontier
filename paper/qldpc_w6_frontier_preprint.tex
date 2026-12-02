@@ -1,0 +1,137 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+
+\title{Dual-Certified Weight-6 Zero-4-Cycle CSS qLDPC Codes up to $[[512, 64, 16]]$, Universal Abelian-Lift Distance Ceilings, Pure-Kernel Lean~4 Certification at $d = 12$, and Circuit-Level Evaluation}
+\author{Arjun S. Nair (\texttt{@Ajwebdevs})}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We construct, independently certify, and physically benchmark 33 non-dominated weight-6, zero-4-cycle CSS quantum low-density parity-check (qLDPC) codes spanning block lengths $n \in [90, 512]$ and distances $d \in [8, 16]$ (with one dominated intermediate code \texttt{252-36-11} retained only in raw $n \le 252$ solver receipts), building on pair-partition cyclic permutation matrix (CPM) lifts~\cite{okada2026,qldpcchallenge} and two-block group-algebra coset lifted products~\cite{rajpurohit2026}. Every code in the 33-code suite reaches evidence tier \textbf{T2} (two independent exact distance implementations: upstream \texttt{dist-m4ri method=2}~\cite{distm4ri} with zero random-window steps and an independent zero-symmetry C++23/ARM64 NEON branch-and-bound solver). At $w \le 6, n \le 512$, our \texttt{t7x16\_b} cyclic lift $[[512, 64, 16]]$ achieves exact $kd^2/n = 32.00$ (\textbf{T2}) with zero 4-cycles and 448 six-cycles, ranking \#1 at $w \le 6, n \le 512$ and exceeding the highest exact weight-6 efficiency at $n \le 512$ ($28.00$ on \texttt{448-64-14} and \texttt{462-66-14} by \texttt{@omar7550}) on \texttt{unitaryfoundation/qldpc-challenge}~\cite{qldpcchallenge} by $+14.3\%$ (while unbounded $w \le 6$ board leaders at larger $n$ are \texttt{768-98-18} at $41.34$, \texttt{784-112-17} at $41.29$, and \texttt{944-120-18} at $41.19$). Meanwhile \texttt{f8x18\_a} reaches exact $[[450, 50, 16]]$ ($28.44$, \textbf{T2}) and a new \texttt{keller\_518} lift $[[294, 42, 12]]$ (\textbf{T2}) improves on Keller's exact $[[294, 42, 11]]$ by $+1$ in distance. We further prove the exact block-circulant rate law over $\mathbb{F}_2[x]/(x^\ell - 1)$ ($116/116$ lifts, with $k(2^a) = (L-2J)2^a$), universal $\mathbb{Z}^{b_1}$-cover constant distance ceilings over all finite abelian lifts $|G|\to\infty$ saturated by $[[512, 64, 16]]$ and $[[450, 50, 16]]$, an even-distance parity law for \texttt{keller\_518}, the highest board-bound pure-kernel Lean~4 formal certificate (\textbf{T4}) at $d = 12$ on $[[252, 36, 12]]$ (above committed $d = 10$ \texttt{native\_decide} cert \texttt{663-351-10} and matching \texttt{QECLean/bb-distance-lean}'s unbound $d = 12$ Gross proof~\cite{qeclean2026}) alongside $[[90, 10, 8]]$ and $[[154, 22, 9]]$ (\texttt{template6x14} / \texttt{keller\_294} base), native fold-transversal Hadamard and Pauli-framed fold-CZ logical gates ($10/10$ pass \texttt{transversal\_gates.py}), and Stim BP+LSD/OSD circuit-level LER and 2D/neutral-atom hardware layout benchmarks against IBM's Gross code $[[144, 12, 12]]$~\cite{bravyi2024}.
+\end{abstract}
+
+\section{Evidence Tiers and Attributed Constructions}
+Every claim is scoped to the weakest verified tier among compared objects: \textbf{T0}/\texttt{T0\_interval} (heuristic upper bound or verified lower bound plus RW upper bound), \textbf{T2} (two independent exact distance implementations agreeing on both $d_X$ and $d_Z$), \textbf{T4} (two-sided pure-kernel Lean~4 \texttt{v4.36.0} exact rank and exact distance proof using strictly \texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}, bit-for-bit JSON matrix binding via \texttt{scripts/check\_binding.py}, and independent \texttt{leanchecker -v} replay), and \textbf{C1}/\textbf{C2} (canonical circuit DEM $d_{\mathrm{circ}}$ and circuit-level LER with mandatory IBM Gross control reproduction~\cite{bravyi2024}).
+
+Our codes combine two attributed mechanisms: (1) pair-partition CPM lifts building on Okada--Kasai~\cite{okada2026}, T.~Keller (\texttt{keller\_294}/\texttt{template6x14} and \texttt{keller\_518} $6\times 14$), M.~de~Messieres ($7\times 16$ sparse shapes), and \texttt{@omar7550}~\cite{qldpcchallenge}, extended with acyclic-forest zero-weak-qubit templates \texttt{t7x16\_a}, \texttt{t7x16\_b}, \texttt{f8x18\_a}, and \texttt{f8x18\_b}; and (2) two-block group-algebra coset lifted products building on Rajpurohit--Lalitha--Garani~\cite{rajpurohit2026} and board contributions by \texttt{@vprusso}, \texttt{@MathysRennela}, and \texttt{@rajendrarajpurohit}~\cite{qldpcchallenge}, yielding exact thickness-2 biplanar codes $[[124, 10, 12]]$ and $[[160, 8, 14]]$.
+
+\section{Certified Parameter Frontier}
+All 33 non-dominated exported codes ($n \in [90, 512]$: 29 from $n \in [90, 496]$ excluding dominated \texttt{252-36-11} in raw receipts, plus 4 new $d=16$ codes at $n \in [450, 512]$) are dual-certified exact (\textbf{T2}) with $w_{\max}=6$, $c_4=0$, zero duplicates, and \texttt{board\_advancing=true}. Table~\ref{tab:frontier} lists flagship codes with exact bipartite 6-cycle totals $c_6 = c_6(X) + c_6(Z)$ computed directly from \texttt{codes/*.json}. On the live board~\cite{qldpcchallenge}, unbounded $w \le 6$ leaders at larger blocklengths are \texttt{768-98-18} ($41.34$), \texttt{784-112-17} ($41.29$), and \texttt{944-120-18} ($41.19$), while $[[512, 64, 16]]$ ($32.00$, \textbf{T2}) ranks \#1 at $w \le 6, n \le 512$.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{llrrrrl}
+\toprule
+Code $[[n,k,d]]$ & Family / Lift & $kd^2/n$ & $n/k$ & $c_6$ & Tier & Independent Exact Verification \\
+\midrule
+$[[512, 64, 16]]$ & \texttt{t7x16\_b}, $\mathbb{Z}_{32}$ & 32.00 & 8.0 & 448 & T2 & \texttt{dist-m4ri} (7.13s) + C++512 (18.50s) \\
+$[[450, 50, 16]]$ & \texttt{f8x18\_a}, $\mathbb{Z}_{25}$ & 28.44 & 9.0 & 550 & T2 & \texttt{dist-m4ri} (4.02s) + C++512 (10.62s) \\
+$[[448, 56, 15]]$ & \texttt{t7x16\_b}, $\mathbb{Z}_{28}$ & 28.12 & 8.0 & 392 & T2 & \texttt{dist-m4ri} (2.13s) + C++512 (5.86s) \\
+$[[378, 42, 15]]$ & \texttt{f8x18\_a}, $\mathbb{Z}_{21}$ & 25.00 & 9.0 & 462 & T2 & \texttt{dist-m4ri} (1.04s) + C++512 (2.92s) \\
+$[[294, 42, 12]]$ & \texttt{keller\_518}, $\mathbb{Z}_{21}$ & 20.57 & 7.0 & 336 & T2 & \texttt{dist-m4ri} (0.05s) + C++512 (0.22s) \\
+$[[252, 36, 12]]$ & \texttt{keller\_518}, $\mathbb{Z}_{18}$ & 20.57 & 7.0 & 288 & T4 & Lean~4 \texttt{Cert252Top1Exact} + T2 \\
+$[[252, 28, 13]]$ & \texttt{f8x18\_a}, $\mathbb{Z}_{14}$ & 18.78 & 9.0 & 476 & T2 & \texttt{dist-m4ri} (0.40s) + C++ \texttt{sym=0} \\
+$[[160, 8, 14]]$ & \texttt{TwistedN2(5,4)} & 9.80 & 20.0 & 280 & T2 & \texttt{dist-m4ri} (0.34s) + C++ \texttt{sym=0} \\
+$[[124, 10, 12]]$ & \texttt{Reg\_C31} & 11.61 & 12.4 & 372 & T2 & \texttt{dist-m4ri} (0.10s) + C++ \texttt{sym=0} \\
+$[[154, 22, 9]]$ & \texttt{template6x14} (\texttt{keller\_294}), $\mathbb{Z}_{11}$ & 11.57 & 7.0 & 198 & T4 & Lean~4 \texttt{Cert154Exact} + SAT + T2 \\
+$[[90, 10, 8]]$ & \texttt{f8x18\_a}, $\mathbb{Z}_{5}$ & 7.11 & 9.0 & 280 & T4 & Lean~4 \texttt{Cert90Exact} + SAT + MILP + T2 \\
+\bottomrule
+\end{tabular}
+\caption{Flagship weight-6, zero-4-cycle CSS codes certified to T2 or T4, with exact total bipartite 6-cycles $c_6 = c_6(X) + c_6(Z)$.}
+\label{tab:frontier}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/pareto_frontier_w6.png}
+\caption{Weight-6 zero-4-cycle CSS qLDPC efficiency frontier ($n \le 512$) comparing this work's 33 non-dominated dual-exact codes (30 T2 + 3 T4 pure-kernel Lean~4) against live board entries~\cite{qldpcchallenge}.}
+\end{figure}
+
+\section{Pure-Kernel Lean~4 Proof-Tree Certification at $d = 12$}
+Our C++23/NEON kernels are guarded against pure-Python exact oracles via $1{,}000$ 256-bit trials, $1{,}000$ 512-bit trials, $2{,}042$ exhaustive small-code B\&B trials, and $106$ deep $d \in [6, 12]$ K\"unneth HGP and benchmark trials; across all 16 wide exports ($n = 272\text{--}496$), our zero-symmetry C++512 B&B completes in $29.41\text{s}$ total and agrees bit-for-bit with \texttt{dist-m4ri}~\cite{distm4ri}. To achieve the highest board-bound pure-kernel Lean~4 formal certificate ($d = 12$, above the board's committed $d = 10$ \texttt{native\_decide} certificate \texttt{663-351-10}~\cite{qldpcchallenge} and matching \texttt{QECLean/bb-distance-lean}'s unbound $d = 12$ Gross proof~\cite{qeclean2026}), we decouple untrusted C++23 refutation search from a verified GMP-bitmask bytecode replay checker (\texttt{FoundryCore.RefuteTree*}), combined with Lean-proven cyclic-shift orbit reduction ($252 \to 14$ roots) and formally proven depth-1 child splitting (\texttt{splitStatesAux\_sound}). For $[[252, 36, 12]]$ (\texttt{Cert252Top1Exact}, $99{,}285$ X nodes, $100{,}160$ Z nodes), 25 parallel leaf modules compile in $\approx 5.5$~min, proving the combined rank and two-sided distance theorem \texttt{cert252Top1\_exact\_css\_certificate} (alongside \texttt{cert154\_exact\_css\_certificate} and \texttt{cert90\_exact\_css\_certificate}), passing \texttt{AuditGate.lean} (strictly 3 standard axioms), bit-for-bit Lean-to-JSON binding (\texttt{scripts/check\_binding.py}, \texttt{BINDING\_ALL\_OK count=3}), and independent \texttt{leanchecker -v} replay (\texttt{scripts/replay\_lean.py}).
+
+\section{Algebraic Rate Law and Universal Abelian-Lift Distance Ceilings}
+\begin{theorem}[Block-Circulant Rate Law]
+For a $J \times L$ pair-partition lift with $\mathbb{F}_2[x]$ Smith Normal Form invariant factors $\{f_i(x)\}$ and $\{g_i(x)\}$, $k(\ell) = (L - 2J)\ell + \delta_X(\ell) + \delta_Z(\ell)$ with $\delta_X(\ell) = \sum_{i=1}^J \deg\gcd(f_i(x), x^\ell - 1)$ and $\delta_X = \delta_Z$ under ZX-duality. Whenever $\operatorname{rank}_{\mathbb{F}_2}(B_X) = \operatorname{rank}_{\mathbb{F}_2}(B_Z) = J$, $k(2^a) = (L-2J)2^a$ holds unconditionally for all $a \ge 0$.
+\end{theorem}
+Theorem~1 matches $116/116$ lifts across \texttt{receipts/scaling\_family\_table.json} and $[[512, 64, 16]]$.
+
+\begin{theorem}[Universal $\mathbb{Z}^{b_1}$-Cover Distance Ceilings]
+Explicit finite-weight Laurent-polynomial logical operators in $\ker_{\mathbb{F}_2[\mathbb{Z}^{b_1}]}(H_Z(\mathbf{t}^{-1}))$ prove constant upper bounds over all finite abelian lifts $(G,\phi)$ of arbitrary order $|G|\to\infty$: $d \le 12$ generically ($d \le 15$ unconditionally) on \texttt{t7x16\_a}; $d \le 16$ generically ($d \le 17$ unconditionally) on \texttt{t7x16\_b}, saturated by $[[512, 64, 16]]$; $d \le 16$ unconditionally on \texttt{f8x18\_a}, saturated by $[[450, 50, 16]]$; and $d \le 16$ unconditionally on \texttt{keller\_518}.
+\end{theorem}
+
+\begin{proposition}[Even-Distance Parity Law for \texttt{keller\_518}]
+Because $\mathbf{1}_{14} \in \operatorname{rowspace}(B_X) \cap \operatorname{rowspace}(B_Z)$, every finite abelian lift of \texttt{keller\_518} satisfies $\mathbf{1}_{14|G|} \in \operatorname{rowspace}(H_X) \cap \operatorname{rowspace}(H_Z)$ and therefore has strictly even distance, forbidding $d = 13$. (By contrast, odd-distance $[[154, 22, 9]]$ is lifted from \texttt{template6x14} based on \texttt{keller\_294}, where $\mathbf{1}_{14} \notin \operatorname{rowspace}(B_X)$.)
+\end{proposition}
+
+Exhaustive computational negative searches are reported strictly within their searched families: $0/1{,}575{,}936$ lifts over 93 coset systems beat IBM Gross at $n=144$, and unit-$c_0$ searches found $0$ $d=15$ lifts on \texttt{t7x16\_b} for $\ell\in[23,27]$ and $0$ $d=16$ lifts for $\ell\in[29,31]$.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.96\linewidth]{figures/universal_cover_scaling.png}
+\caption{Exact distance $d(\ell)$ and efficiency $kd^2/n$ scaling across cyclic lift orders $\ell$, illustrating the universal $\mathbb{Z}^{b_1}$-cover distance ceilings of Theorem~2 saturated by $[[512,64,16]]$ and $[[450,50,16]]$.}
+\end{figure}
+
+\section{Circuit-Level Noise Evaluation Against IBM Gross}
+Under canonical Stim depolarizing noise and \texttt{bplsd-cs-10}, IBM Gross's 7-CX-slot unflagged interleaved circuit reproduces Bravyi et~al.~\cite{bravyi2024} across $p\in[0.001, 0.004]$ ($p_{L,\mathrm{rnd}} = 4.17\times 10^{-6}$ at $p=0.001$, $2.37\times 10^{-4}$ at $p=0.002$, $2.25\times 10^{-3}$ at $p=0.003$, $1.21\times 10^{-2}$ at $p=0.004$). Under the identical sequential edge-colored schedule at $p = 0.001$ ($R=d$, pre-registered metric $p_L/(kR)$), IBM Gross yields $2.78\times 10^{-6}$ (95\% Wilson CI $[1.08\times 10^{-6}, 7.14\times 10^{-6}]$); point estimates are $2.98\times 10^{-7}$ ($[5.30\times 10^{-8}, 1.68\times 10^{-6}]$, $9.3\times$ lower at $4.67\times$ logicals) for $[[448, 56, 15]]$, $1.79\times 10^{-6}$ ($[4.90\times 10^{-7}, 6.51\times 10^{-6}]$, $36\%$ lower under identical schedule) for $[[160, 8, 14]]$, $1.92\times 10^{-6}$ ($[9.32\times 10^{-7}, 3.97\times 10^{-6}]$, $31\%$ lower at $2.33\times$ logicals) for $[[252, 28, 13]]$, and $4.36\times 10^{-6}$ ($[2.88\times 10^{-6}, 6.61\times 10^{-6}]$, $1.57\times$ higher at $3.5\times$ logicals, beating $[[294, 42, 11]]$ at $4.98\times 10^{-6}$) for $[[294, 42, 12]]$---all four 95\% Wilson CIs overlap Gross's interval at $p=0.001$. At code-capacity $p = 0.04$, lower $c_6$ slightly raises pure-BP convergence within $(3,6)$-regular codes ($93.3\text{--}93.4\%$ vs.\ $93.0\%$), whereas irregular $(c_2, c_3)$ lifts show lower pre-OSD convergence ($71.5\text{--}83.5\%$ vs.\ $90.7\text{--}93.6\%$) while still achieving $2.2\text{--}4.1\times$ lower post-OSD/LSD LER. Naive random coloring drops $[[252, 36, 12]]$ to $6.94\times 10^{-6}$ ($d_{\mathrm{circ}} \le 7$), motivating lifted base-template depth-7/8 schedules; on $[[90, 10, 8]]$, \texttt{dist-m4ri method=2} certifies exact \textbf{C1} $d_{\mathrm{circ}} = 8 = d$ at both $r=2$ and $r=8$ with Johnson-coil flags, while flagged $d\in[12,16]$ DEMs (including Gross) certify $d_{\mathrm{circ}} \ge 8\text{--}9$ (\texttt{T0\_interval}) within 20~s CC budgets.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/ler_vs_ibm_gross.png}
+\caption{Circuit-level, phenomenological, and code-capacity per-logical-qubit LER compared against IBM Gross $[[144,12,12]]$~\cite{bravyi2024} with 95\% Wilson confidence intervals.}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.92\linewidth]{figures/bp_convergence_vs_c6.png}
+\caption{Pre-OSD pure-BP convergence (at code-capacity $p = 0.04$) and post-OSD/LSD LER ratios versus Tanner 6-cycle counts.}
+\end{figure}
+
+\section{Fault-Tolerant Logical Gates and Hardware Layout Trade-Offs}
+All 9 flagship codes plus IBM Gross pass \texttt{verify/transversal\_gates.py} ($10/10$): every flagship admits fixed-point-free involutory ZX-dualities giving fold-transversal Hadamard ($|\langle\mathrm{Aut}, H_\tau\rangle| \in [10, 64]$), a canonical 2-cycle symplectic cyclic-shift basis on pair-partition lifts, and depth-1 Pauli-framed fold-CZ inducing $k/2$ simultaneous logical CZ gates (honestly noting $0$ raw zero-frame Stage-2 involutions vs.\ Gross's $6/84$). On hardware layouts, $[[124, 10, 12]]$ and $[[160, 8, 14]]$ achieve exact \texttt{networkx.check\_planarity} thickness~2 matching IBM Gross ($124\text{-}10\text{-}12$ improves on Gross in swaps $546$ vs.\ $762$, mean wire $3.87$ vs.\ $4.10$, and crossings $13{,}606$ vs.\ $18{,}380$). On \texttt{local-2d-bilayer} ($r = 6.93 \le 7.00$, max check swaps $12$ matching Gross), $[[252, 36, 12]]$ ($41.3$ swaps/logical, $-35.0\%$, $3.0\times$ logicals) and $[[294, 42, 12]]$ ($44.2$ swaps/logical, $-30.3\%$, $3.5\times$ logicals) reduce MST swaps per logical qubit by $30\text{--}35\%$ vs.\ Gross ($63.5$), while $[[252, 28, 13]]$ achieves $53.6$ swaps/logical ($-15.6\%$, $2.33\times$ logicals) at $d=13$; all three require $7.6\text{--}10.5\%$ layer-3 edges in strict planar partition. Larger $n \ge 378$ codes remain \texttt{unrestricted} under 2D bilayer annealing ($r = 10.54\text{--}11.00$) and map naturally to reconfigurable neutral-atom arrays in constant 7--8 uniform 1D parallel AOD shift layers up to $[[512, 64, 16]]$.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.96\linewidth]{figures/hardware_and_formal_summary.png}
+\caption{(A) 2D MST routing swaps per logical qubit versus data-qubit overhead $n/k$ against IBM Gross. (B) Formal Lean~4 exact distance certificates across the benchmark board~\cite{qldpcchallenge}.}
+\end{figure}
+
+\begin{thebibliography}{9}
+\bibitem{bravyi2024}
+S.~Bravyi, A.~W. Cross, J.~M. Gambetta, D.~Maslov, P.~Rall, and T.~J. Yoder,
+``High-threshold and low-overhead fault-tolerant quantum memory,''
+\emph{Nature} \textbf{627}, 778--782 (2024).
+
+\bibitem{okada2026}
+K.~Okada and K.~Kasai,
+``Pair-partition cyclic permutation matrix weight-6 CSS qLDPC constructions,''
+\texttt{arXiv:2607.14091} (2026).
+
+\bibitem{rajpurohit2026}
+R.~Rajpurohit, V.~Lalitha, and S.~S. Garani,
+``Coset lifted product quantum LDPC codes,''
+\texttt{arXiv:2610.12782} (2026).
+
+\bibitem{qldpcchallenge}
+Unitary Foundation and contributors (\texttt{@TimoKellerMath}, \texttt{@MicheldeMessieres}, \texttt{@omar7550}, \texttt{@vprusso}, \texttt{@MathysRennela}, \texttt{@rajendrarajpurohit}),
+\emph{qLDPC Challenge Benchmark},
+\url{https://github.com/unitaryfoundation/qldpc-challenge} (2026).
+
+\bibitem{distm4ri}
+L.~Pryadko et~al.,
+\emph{QEC-pages/dist-m4ri} v0.17.5 exact minimum-distance cluster solver,
+\url{https://github.com/QEC-pages/dist-m4ri}.
+
+\bibitem{qeclean2026}
+QECLean,
+\emph{bb-distance-lean}: Formal Lean~4 distance verification of the $[[144, 12, 12]]$ bivariate bicycle Gross code,
+\url{https://github.com/QECLean/bb-distance-lean}.
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,810 @@
+{
+  "codes": [
+    {
+      "slug": "144-12-12",
+      "n": 144,
+      "k": 12,
+      "d": 12,
+      "data_per_logical": 12.0,
+      "family": "bivariate-bicycle",
+      "template": null,
+      "thickness": {
+        "num_vertices": 288,
+        "num_edges": 864,
+        "euler_lb": 2,
+        "thickness_upper": 2,
+        "exact_biplanar": true,
+        "method": "algebraic_two_block",
+        "layer_edges": [
+          432,
+          432
+        ],
+        "overflow_fraction": 0.0,
+        "all_layers_planar": true
+      },
+      "best_interaction_radius": 6.0,
+      "best_locality_class": "local-2d-bilayer",
+      "local2d": {
+        "fold_1layer": {
+          "layers": 1,
+          "max_per_site": 1,
+          "min_spacing": 1.0,
+          "interaction_radius": 8.544,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 1260,
+          "mst_max_check_swaps": 16
+        },
+        "fold_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 6.0828,
+          "locality_class": "local-2d-bilayer",
+          "mst_total_swaps": 728,
+          "mst_max_check_swaps": 11
+        },
+        "hinge_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 6.0828,
+          "locality_class": "local-2d-bilayer",
+          "mst_total_swaps": 728,
+          "mst_max_check_swaps": 11
+        },
+        "tri_hinge_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 6.9282,
+          "locality_class": "local-2d-bilayer",
+          "mst_total_swaps": 921,
+          "mst_max_check_swaps": 12
+        },
+        "published_board_layout": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 6.0,
+          "locality_class": "local-2d-bilayer",
+          "mst_total_swaps": 762,
+          "mst_max_check_swaps": 12
+        }
+      },
+      "grid_embedding": {
+        "mean_manhattan_wire": 4.097,
+        "max_manhattan_wire": 13.0,
+        "tanner_crossings": 18380,
+        "max_check_weight": 6,
+        "max_qubit_degree": 6
+      },
+      "neutral_atom_aod": {
+        "structure": "bivariate_bicycle_Z_12xZ_6",
+        "lift_order": 72,
+        "base_shape": "1x2",
+        "parallel_aod_layers_interleaved": 7,
+        "aod_shifts_per_check_type": 6,
+        "uniform_1d_translation_per_base_edge": true,
+        "notes": "2D torus rigid shifts on 12x6 array (3 shifts in A + 3 in B); 7 interleaved CX layers."
+      }
+    },
+    {
+      "slug": "90-10-8",
+      "n": 90,
+      "k": 10,
+      "d": 8,
+      "data_per_logical": 9.0,
+      "family": "pair-partition-cpm",
+      "template": "f8x18_a",
+      "thickness": {
+        "num_vertices": 170,
+        "num_edges": 480,
+        "euler_lb": 2,
+        "thickness_upper": 3,
+        "exact_biplanar": false,
+        "method": "boyer_myrvold_greedy",
+        "layer_edges": [
+          247,
+          186,
+          47
+        ],
+        "overflow_fraction": 0.0979,
+        "all_layers_planar": true
+      },
+      "best_interaction_radius": 5.3852,
+      "best_locality_class": "local-2d-bilayer",
+      "local2d": {
+        "fold_1layer": {
+          "layers": 1,
+          "max_per_site": 1,
+          "min_spacing": 1.0,
+          "interaction_radius": 7.2801,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 580,
+          "mst_max_check_swaps": 13
+        },
+        "fold_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 5.3852,
+          "locality_class": "local-2d-bilayer",
+          "mst_total_swaps": 354,
+          "mst_max_check_swaps": 9
+        },
+        "hinge_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 5.3852,
+          "locality_class": "local-2d-bilayer",
+          "mst_total_swaps": 354,
+          "mst_max_check_swaps": 9
+        },
+        "tri_hinge_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 6.9282,
+          "locality_class": "local-2d-bilayer",
+          "mst_total_swaps": 424,
+          "mst_max_check_swaps": 9
+        }
+      },
+      "grid_embedding": {
+        "mean_manhattan_wire": 3.502,
+        "max_manhattan_wire": 11.0,
+        "tanner_crossings": 7012,
+        "max_check_weight": 6,
+        "max_qubit_degree": 6
+      },
+      "neutral_atom_aod": {
+        "structure": "cyclic_lift_Z_5_on_8x18",
+        "lift_order": 5,
+        "base_shape": "8x18",
+        "parallel_aod_layers_interleaved": 8,
+        "aod_shifts_per_check_type": 6,
+        "uniform_1d_translation_per_base_edge": true,
+        "notes": "Every base edge lifts to 5 parallel uniform 1D shifts on an 5-atom register; 8 interleaved CX layers cover all 40+40 checks."
+      }
+    },
+    {
+      "slug": "124-10-12",
+      "n": 124,
+      "k": 10,
+      "d": 12,
+      "data_per_logical": 12.4,
+      "family": "2bga-coset",
+      "template": null,
+      "thickness": {
+        "num_vertices": 248,
+        "num_edges": 744,
+        "euler_lb": 2,
+        "thickness_upper": 2,
+        "exact_biplanar": true,
+        "method": "algebraic_two_block",
+        "layer_edges": [
+          372,
+          372
+        ],
+        "overflow_fraction": 0.0,
+        "all_layers_planar": true
+      },
+      "best_interaction_radius": 6.0,
+      "best_locality_class": "local-2d-bilayer",
+      "local2d": {
+        "fold_1layer": {
+          "layers": 1,
+          "max_per_site": 1,
+          "min_spacing": 1.0,
+          "interaction_radius": 8.0623,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 982,
+          "mst_max_check_swaps": 14
+        },
+        "fold_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 6.0,
+          "locality_class": "local-2d-bilayer",
+          "mst_total_swaps": 546,
+          "mst_max_check_swaps": 9
+        },
+        "hinge_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 6.0,
+          "locality_class": "local-2d-bilayer",
+          "mst_total_swaps": 546,
+          "mst_max_check_swaps": 9
+        },
+        "tri_hinge_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 6.9282,
+          "locality_class": "local-2d-bilayer",
+          "mst_total_swaps": 789,
+          "mst_max_check_swaps": 10
+        }
+      },
+      "grid_embedding": {
+        "mean_manhattan_wire": 3.871,
+        "max_manhattan_wire": 12.0,
+        "tanner_crossings": 13606,
+        "max_check_weight": 6,
+        "max_qubit_degree": 6
+      },
+      "neutral_atom_aod": {
+        "structure": "coset_lp_regular_C_31",
+        "lift_order": 31,
+        "base_shape": "2x4",
+        "parallel_aod_layers_interleaved": 7,
+        "aod_shifts_per_check_type": 6,
+        "uniform_1d_translation_per_base_edge": true,
+        "notes": "Abelian cyclic C_31 shifts on 31-atom registers (3 in A + 3 in B); 7 interleaved CX layers."
+      }
+    },
+    {
+      "slug": "160-8-14",
+      "n": 160,
+      "k": 8,
+      "d": 14,
+      "data_per_logical": 20.0,
+      "family": "2bga-coset",
+      "template": null,
+      "thickness": {
+        "num_vertices": 320,
+        "num_edges": 960,
+        "euler_lb": 2,
+        "thickness_upper": 2,
+        "exact_biplanar": true,
+        "method": "algebraic_two_block",
+        "layer_edges": [
+          480,
+          480
+        ],
+        "overflow_fraction": 0.0,
+        "all_layers_planar": true
+      },
+      "best_interaction_radius": 6.9282,
+      "best_locality_class": "local-2d-bilayer",
+      "local2d": {
+        "fold_1layer": {
+          "layers": 1,
+          "max_per_site": 1,
+          "min_spacing": 1.0,
+          "interaction_radius": 10.4403,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 1720,
+          "mst_max_check_swaps": 19
+        },
+        "fold_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 7.0711,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 980,
+          "mst_max_check_swaps": 11
+        },
+        "hinge_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 7.0,
+          "locality_class": "local-2d-bilayer",
+          "mst_total_swaps": 1054,
+          "mst_max_check_swaps": 12
+        },
+        "tri_hinge_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 6.9282,
+          "locality_class": "local-2d-bilayer",
+          "mst_total_swaps": 1010,
+          "mst_max_check_swaps": 11
+        }
+      },
+      "grid_embedding": {
+        "mean_manhattan_wire": 4.887,
+        "max_manhattan_wire": 14.294,
+        "tanner_crossings": 32476,
+        "max_check_weight": 6,
+        "max_qubit_degree": 6
+      },
+      "neutral_atom_aod": {
+        "structure": "coset_lp_non_abelian_TwistedN2_5_4",
+        "lift_order": 40,
+        "base_shape": "2x4",
+        "parallel_aod_layers_interleaved": 7,
+        "aod_shifts_per_check_type": 6,
+        "uniform_1d_translation_per_base_edge": false,
+        "notes": "Non-abelian TwistedN2(5,4) coset permutations (m=40); requires non-rigid permutation routing."
+      }
+    },
+    {
+      "slug": "252-28-13",
+      "n": 252,
+      "k": 28,
+      "d": 13,
+      "data_per_logical": 9.0,
+      "family": "pair-partition-cpm",
+      "template": "f8x18_a",
+      "thickness": {
+        "num_vertices": 476,
+        "num_edges": 1344,
+        "euler_lb": 2,
+        "thickness_upper": 3,
+        "exact_biplanar": false,
+        "method": "boyer_myrvold_greedy",
+        "layer_edges": [
+          709,
+          494,
+          141
+        ],
+        "overflow_fraction": 0.1049,
+        "all_layers_planar": true
+      },
+      "best_interaction_radius": 6.9282,
+      "best_locality_class": "local-2d-bilayer",
+      "local2d": {
+        "fold_1layer": {
+          "layers": 1,
+          "max_per_site": 1,
+          "min_spacing": 1.0,
+          "interaction_radius": 12.3693,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 2863,
+          "mst_max_check_swaps": 21
+        },
+        "fold_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 8.2462,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 1789,
+          "mst_max_check_swaps": 15
+        },
+        "hinge_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 7.2801,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 1800,
+          "mst_max_check_swaps": 14
+        },
+        "tri_hinge_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 6.9282,
+          "locality_class": "local-2d-bilayer",
+          "mst_total_swaps": 1501,
+          "mst_max_check_swaps": 12
+        }
+      },
+      "grid_embedding": {
+        "mean_manhattan_wire": 5.055,
+        "max_manhattan_wire": 15.902,
+        "tanner_crossings": 47649,
+        "max_check_weight": 6,
+        "max_qubit_degree": 6
+      },
+      "neutral_atom_aod": {
+        "structure": "cyclic_lift_Z_14_on_8x18",
+        "lift_order": 14,
+        "base_shape": "8x18",
+        "parallel_aod_layers_interleaved": 8,
+        "aod_shifts_per_check_type": 6,
+        "uniform_1d_translation_per_base_edge": true,
+        "notes": "Every base edge lifts to 14 parallel uniform 1D shifts on an 14-atom register; 8 interleaved CX layers cover all 112+112 checks."
+      }
+    },
+    {
+      "slug": "252-36-12",
+      "n": 252,
+      "k": 36,
+      "d": 12,
+      "data_per_logical": 7.0,
+      "family": "pair-partition-cpm",
+      "template": "keller_518",
+      "thickness": {
+        "num_vertices": 468,
+        "num_edges": 1296,
+        "euler_lb": 2,
+        "thickness_upper": 3,
+        "exact_biplanar": false,
+        "method": "boyer_myrvold_greedy",
+        "layer_edges": [
+          689,
+          508,
+          99
+        ],
+        "overflow_fraction": 0.0764,
+        "all_layers_planar": true
+      },
+      "best_interaction_radius": 6.9282,
+      "best_locality_class": "local-2d-bilayer",
+      "local2d": {
+        "fold_1layer": {
+          "layers": 1,
+          "max_per_site": 1,
+          "min_spacing": 1.0,
+          "interaction_radius": 12.53,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 2868,
+          "mst_max_check_swaps": 24
+        },
+        "fold_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 9.2195,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 1744,
+          "mst_max_check_swaps": 14
+        },
+        "hinge_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 8.0,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 1808,
+          "mst_max_check_swaps": 14
+        },
+        "tri_hinge_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 6.9282,
+          "locality_class": "local-2d-bilayer",
+          "mst_total_swaps": 1486,
+          "mst_max_check_swaps": 12
+        }
+      },
+      "grid_embedding": {
+        "mean_manhattan_wire": 5.061,
+        "max_manhattan_wire": 15.268,
+        "tanner_crossings": 46173,
+        "max_check_weight": 6,
+        "max_qubit_degree": 6
+      },
+      "neutral_atom_aod": {
+        "structure": "cyclic_lift_Z_18_on_6x14",
+        "lift_order": 18,
+        "base_shape": "6x14",
+        "parallel_aod_layers_interleaved": 7,
+        "aod_shifts_per_check_type": 6,
+        "uniform_1d_translation_per_base_edge": true,
+        "notes": "Every base edge lifts to 18 parallel uniform 1D shifts on an 18-atom register; 7 interleaved CX layers cover all 108+108 checks."
+      }
+    },
+    {
+      "slug": "294-42-12",
+      "n": 294,
+      "k": 42,
+      "d": 12,
+      "data_per_logical": 7.0,
+      "family": "pair-partition-cpm",
+      "template": "keller_518",
+      "thickness": {
+        "num_vertices": 546,
+        "num_edges": 1512,
+        "euler_lb": 2,
+        "thickness_upper": 3,
+        "exact_biplanar": false,
+        "method": "boyer_myrvold_greedy",
+        "layer_edges": [
+          788,
+          592,
+          132
+        ],
+        "overflow_fraction": 0.0873,
+        "all_layers_planar": true
+      },
+      "best_interaction_radius": 6.9282,
+      "best_locality_class": "local-2d-bilayer",
+      "local2d": {
+        "fold_1layer": {
+          "layers": 1,
+          "max_per_site": 1,
+          "min_spacing": 1.0,
+          "interaction_radius": 13.8924,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 3613,
+          "mst_max_check_swaps": 27
+        },
+        "fold_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 9.434,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 2399,
+          "mst_max_check_swaps": 17
+        },
+        "hinge_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 8.6023,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 2364,
+          "mst_max_check_swaps": 18
+        },
+        "tri_hinge_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 6.9282,
+          "locality_class": "local-2d-bilayer",
+          "mst_total_swaps": 1858,
+          "mst_max_check_swaps": 12
+        }
+      },
+      "grid_embedding": {
+        "mean_manhattan_wire": 5.271,
+        "max_manhattan_wire": 18.026,
+        "tanner_crossings": 59005,
+        "max_check_weight": 6,
+        "max_qubit_degree": 6
+      },
+      "neutral_atom_aod": {
+        "structure": "cyclic_lift_Z_21_on_6x14",
+        "lift_order": 21,
+        "base_shape": "6x14",
+        "parallel_aod_layers_interleaved": 7,
+        "aod_shifts_per_check_type": 6,
+        "uniform_1d_translation_per_base_edge": true,
+        "notes": "Every base edge lifts to 21 parallel uniform 1D shifts on an 21-atom register; 7 interleaved CX layers cover all 126+126 checks."
+      }
+    },
+    {
+      "slug": "378-42-15",
+      "n": 378,
+      "k": 42,
+      "d": 15,
+      "data_per_logical": 9.0,
+      "family": "pair-partition-cpm",
+      "template": "f8x18_a",
+      "thickness": {
+        "num_vertices": 714,
+        "num_edges": 2016,
+        "euler_lb": 2,
+        "thickness_upper": 3,
+        "exact_biplanar": false,
+        "method": "boyer_myrvold_greedy",
+        "layer_edges": [
+          1067,
+          740,
+          209
+        ],
+        "overflow_fraction": 0.1037,
+        "all_layers_planar": true
+      },
+      "best_interaction_radius": 10.5357,
+      "best_locality_class": "unrestricted",
+      "local2d": {
+        "fold_1layer": {
+          "layers": 1,
+          "max_per_site": 1,
+          "min_spacing": 1.0,
+          "interaction_radius": 16.5529,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 6236,
+          "mst_max_check_swaps": 30
+        },
+        "fold_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 12.0416,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 4091,
+          "mst_max_check_swaps": 23
+        },
+        "hinge_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 11.0,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 3974,
+          "mst_max_check_swaps": 21
+        },
+        "tri_hinge_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 10.5357,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 2941,
+          "mst_max_check_swaps": 19
+        }
+      },
+      "grid_embedding": {
+        "mean_manhattan_wire": 6.257,
+        "max_manhattan_wire": 22.268,
+        "tanner_crossings": 110371,
+        "max_check_weight": 6,
+        "max_qubit_degree": 6
+      },
+      "neutral_atom_aod": {
+        "structure": "cyclic_lift_Z_21_on_8x18",
+        "lift_order": 21,
+        "base_shape": "8x18",
+        "parallel_aod_layers_interleaved": 8,
+        "aod_shifts_per_check_type": 6,
+        "uniform_1d_translation_per_base_edge": true,
+        "notes": "Every base edge lifts to 21 parallel uniform 1D shifts on an 21-atom register; 8 interleaved CX layers cover all 168+168 checks."
+      }
+    },
+    {
+      "slug": "448-56-15",
+      "n": 448,
+      "k": 56,
+      "d": 15,
+      "data_per_logical": 8.0,
+      "family": "pair-partition-cpm",
+      "template": "t7x16_b",
+      "thickness": {
+        "num_vertices": 840,
+        "num_edges": 2352,
+        "euler_lb": 2,
+        "thickness_upper": 3,
+        "exact_biplanar": false,
+        "method": "boyer_myrvold_greedy",
+        "layer_edges": [
+          1209,
+          845,
+          298
+        ],
+        "overflow_fraction": 0.1267,
+        "all_layers_planar": true
+      },
+      "best_interaction_radius": 11.0,
+      "best_locality_class": "unrestricted",
+      "local2d": {
+        "fold_1layer": {
+          "layers": 1,
+          "max_per_site": 1,
+          "min_spacing": 1.0,
+          "interaction_radius": 17.4642,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 6916,
+          "mst_max_check_swaps": 34
+        },
+        "fold_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 12.3693,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 4834,
+          "mst_max_check_swaps": 22
+        },
+        "hinge_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 11.3137,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 4802,
+          "mst_max_check_swaps": 24
+        },
+        "tri_hinge_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 11.0,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 3508,
+          "mst_max_check_swaps": 22
+        }
+      },
+      "grid_embedding": {
+        "mean_manhattan_wire": 6.516,
+        "max_manhattan_wire": 23.804,
+        "tanner_crossings": 136921,
+        "max_check_weight": 6,
+        "max_qubit_degree": 6
+      },
+      "neutral_atom_aod": {
+        "structure": "cyclic_lift_Z_28_on_7x16",
+        "lift_order": 28,
+        "base_shape": "7x16",
+        "parallel_aod_layers_interleaved": 7,
+        "aod_shifts_per_check_type": 6,
+        "uniform_1d_translation_per_base_edge": true,
+        "notes": "Every base edge lifts to 28 parallel uniform 1D shifts on an 28-atom register; 7 interleaved CX layers cover all 196+196 checks."
+      }
+    },
+    {
+      "slug": "512-64-16",
+      "n": 512,
+      "k": 64,
+      "d": 16,
+      "data_per_logical": 8.0,
+      "family": "pair-partition-cpm",
+      "template": "t7x16_b",
+      "thickness": {
+        "num_vertices": 960,
+        "num_edges": 2688,
+        "euler_lb": 2,
+        "thickness_upper": 3,
+        "exact_biplanar": false,
+        "method": "boyer_myrvold_greedy",
+        "layer_edges": [
+          1376,
+          958,
+          354
+        ],
+        "overflow_fraction": 0.1317,
+        "all_layers_planar": true
+      },
+      "best_interaction_radius": 10.583,
+      "best_locality_class": "unrestricted",
+      "local2d": {
+        "fold_1layer": {
+          "layers": 1,
+          "max_per_site": 1,
+          "min_spacing": 1.0,
+          "interaction_radius": 17.8885,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 8359,
+          "mst_max_check_swaps": 33
+        },
+        "fold_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 12.8062,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 5620,
+          "mst_max_check_swaps": 24
+        },
+        "hinge_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 11.0454,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 5467,
+          "mst_max_check_swaps": 21
+        },
+        "tri_hinge_2layer": {
+          "layers": 2,
+          "max_per_site": 2,
+          "min_spacing": 1.0,
+          "interaction_radius": 10.583,
+          "locality_class": "unrestricted",
+          "mst_total_swaps": 3993,
+          "mst_max_check_swaps": 22
+        }
+      },
+      "grid_embedding": {
+        "mean_manhattan_wire": 6.499,
+        "max_manhattan_wire": 22.072,
+        "tanner_crossings": 154781,
+        "max_check_weight": 6,
+        "max_qubit_degree": 6
+      },
+      "neutral_atom_aod": {
+        "structure": "cyclic_lift_Z_32_on_7x16",
+        "lift_order": 32,
+        "base_shape": "7x16",
+        "parallel_aod_layers_interleaved": 7,
+        "aod_shifts_per_check_type": 6,
+        "uniform_1d_translation_per_base_edge": true,
+        "notes": "Every base edge lifts to 32 parallel uniform 1D shifts on an 32-atom register; 7 interleaved CX layers cover all 224+224 checks."
+      }
+    }
+  ]
+}

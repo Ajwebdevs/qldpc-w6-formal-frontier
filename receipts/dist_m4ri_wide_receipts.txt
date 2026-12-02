@@ -1,0 +1,49 @@
+# Third-party QEC-pages/dist-m4ri v0.17.5 (method=2 exact connected-cluster, zero symmetry, no dmax hint) on ALL 16 n > 256 wide exports
+272-34-12.json: n=272 k=34 d_claim=12 | X=(0, 0.047s, 12 12 0) | Z=(0, 0.089s, 12 12 0)
+  cmd_X: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/272-34-12_hz.mtx finG=dist_m4ri_wide_scratch/272-34-12_hx.mtx debug=0
+  cmd_Z: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/272-34-12_hx.mtx finG=dist_m4ri_wide_scratch/272-34-12_hz.mtx debug=0
+288-32-13.json: n=288 k=32 d_claim=13 | X=(0, 0.100s, 13 13 0) | Z=(0, 0.112s, 13 13 0)
+  cmd_X: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/288-32-13_hz.mtx finG=dist_m4ri_wide_scratch/288-32-13_hx.mtx debug=0
+  cmd_Z: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/288-32-13_hx.mtx finG=dist_m4ri_wide_scratch/288-32-13_hz.mtx debug=0
+288-36-12.json: n=288 k=36 d_claim=12 | X=(0, 0.040s, 12 12 0) | Z=(0, 0.047s, 12 12 0)
+  cmd_X: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/288-36-12_hz.mtx finG=dist_m4ri_wide_scratch/288-36-12_hx.mtx debug=0
+  cmd_Z: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/288-36-12_hx.mtx finG=dist_m4ri_wide_scratch/288-36-12_hz.mtx debug=0
+294-42-12.json: n=294 k=42 d_claim=12 | X=(0, 0.024s, 12 12 0) | Z=(0, 0.026s, 12 12 0)
+  cmd_X: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/294-42-12_hz.mtx finG=dist_m4ri_wide_scratch/294-42-12_hx.mtx debug=0
+  cmd_Z: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/294-42-12_hx.mtx finG=dist_m4ri_wide_scratch/294-42-12_hz.mtx debug=0
+308-44-12.json: n=308 k=44 d_claim=12 | X=(0, 0.023s, 12 12 0) | Z=(0, 0.018s, 12 12 0)
+  cmd_X: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/308-44-12_hz.mtx finG=dist_m4ri_wide_scratch/308-44-12_hx.mtx debug=0
+  cmd_Z: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/308-44-12_hx.mtx finG=dist_m4ri_wide_scratch/308-44-12_hz.mtx debug=0
+320-40-13.json: n=320 k=40 d_claim=13 | X=(0, 0.092s, 13 13 0) | Z=(0, 0.107s, 13 13 0)
+  cmd_X: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/320-40-13_hz.mtx finG=dist_m4ri_wide_scratch/320-40-13_hx.mtx debug=0
+  cmd_Z: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/320-40-13_hx.mtx finG=dist_m4ri_wide_scratch/320-40-13_hz.mtx debug=0
+336-42-13.json: n=336 k=42 d_claim=13 | X=(0, 0.106s, 13 13 0) | Z=(0, 0.121s, 13 13 0)
+  cmd_X: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/336-42-13_hz.mtx finG=dist_m4ri_wide_scratch/336-42-13_hx.mtx debug=0
+  cmd_Z: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/336-42-13_hx.mtx finG=dist_m4ri_wide_scratch/336-42-13_hz.mtx debug=0
+342-38-14.json: n=342 k=38 d_claim=14 | X=(0, 0.181s, 14 14 0) | Z=(0, 0.188s, 14 14 0)
+  cmd_X: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/342-38-14_hz.mtx finG=dist_m4ri_wide_scratch/342-38-14_hx.mtx debug=0
+  cmd_Z: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/342-38-14_hx.mtx finG=dist_m4ri_wide_scratch/342-38-14_hz.mtx debug=0
+360-40-14.json: n=360 k=40 d_claim=14 | X=(0, 0.209s, 14 14 0) | Z=(0, 0.200s, 14 14 0)
+  cmd_X: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/360-40-14_hz.mtx finG=dist_m4ri_wide_scratch/360-40-14_hx.mtx debug=0
+  cmd_Z: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/360-40-14_hx.mtx finG=dist_m4ri_wide_scratch/360-40-14_hz.mtx debug=0
+378-42-15.json: n=378 k=42 d_claim=15 | X=(0, 0.558s, 15 15 0) | Z=(0, 0.479s, 15 15 0)
+  cmd_X: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/378-42-15_hz.mtx finG=dist_m4ri_wide_scratch/378-42-15_hx.mtx debug=0
+  cmd_Z: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/378-42-15_hx.mtx finG=dist_m4ri_wide_scratch/378-42-15_hz.mtx debug=0
+384-48-14.json: n=384 k=48 d_claim=14 | X=(0, 0.240s, 14 14 0) | Z=(0, 0.246s, 14 14 0)
+  cmd_X: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/384-48-14_hz.mtx finG=dist_m4ri_wide_scratch/384-48-14_hx.mtx debug=0
+  cmd_Z: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/384-48-14_hx.mtx finG=dist_m4ri_wide_scratch/384-48-14_hz.mtx debug=0
+400-50-14.json: n=400 k=50 d_claim=14 | X=(0, 0.324s, 14 14 0) | Z=(0, 0.322s, 14 14 0)
+  cmd_X: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/400-50-14_hz.mtx finG=dist_m4ri_wide_scratch/400-50-14_hx.mtx debug=0
+  cmd_Z: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/400-50-14_hx.mtx finG=dist_m4ri_wide_scratch/400-50-14_hz.mtx debug=0
+432-48-15.json: n=432 k=48 d_claim=15 | X=(0, 0.578s, 15 15 0) | Z=(0, 0.597s, 15 15 0)
+  cmd_X: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/432-48-15_hz.mtx finG=dist_m4ri_wide_scratch/432-48-15_hx.mtx debug=0
+  cmd_Z: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/432-48-15_hx.mtx finG=dist_m4ri_wide_scratch/432-48-15_hz.mtx debug=0
+448-56-15.json: n=448 k=56 d_claim=15 | X=(0, 1.021s, 15 15 0) | Z=(0, 1.108s, 15 15 0)
+  cmd_X: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/448-56-15_hz.mtx finG=dist_m4ri_wide_scratch/448-56-15_hx.mtx debug=0
+  cmd_Z: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/448-56-15_hx.mtx finG=dist_m4ri_wide_scratch/448-56-15_hz.mtx debug=0
+480-60-15.json: n=480 k=60 d_claim=15 | X=(0, 1.356s, 15 15 0) | Z=(0, 1.395s, 15 15 0)
+  cmd_X: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/480-60-15_hz.mtx finG=dist_m4ri_wide_scratch/480-60-15_hx.mtx debug=0
+  cmd_Z: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/480-60-15_hx.mtx finG=dist_m4ri_wide_scratch/480-60-15_hz.mtx debug=0
+496-62-15.json: n=496 k=62 d_claim=15 | X=(0, 1.541s, 15 15 0) | Z=(0, 1.162s, 15 15 0)
+  cmd_X: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/496-62-15_hz.mtx finG=dist_m4ri_wide_scratch/496-62-15_hx.mtx debug=0
+  cmd_Z: dist_m4ri method=2 finH=dist_m4ri_wide_scratch/496-62-15_hx.mtx finG=dist_m4ri_wide_scratch/496-62-15_hz.mtx debug=0

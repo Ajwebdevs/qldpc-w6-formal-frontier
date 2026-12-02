@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these qLDPC codes, Lean 4 formal certificates, algebraic proofs, or benchmark results, please cite this work as below."
+title: "Dual-Certified Weight-6 Zero-4-Cycle CSS qLDPC Codes up to [[512, 64, 16]], Universal Abelian-Lift Distance Ceilings, Pure-Kernel Lean 4 Certification at d = 12, and Circuit-Level Evaluation"
+type: software
+authors:
+  - family-names: "Nair"
+    given-names: "Arjun S."
+    alias: "Ajwebdevs"
+repository-code: "https://github.com/Ajwebdevs/qldpc-w6-formal-frontier"
+url: "https://github.com/Ajwebdevs/qldpc-w6-formal-frontier"
+license:
+  - "AGPL-3.0-only"
+  - "CC-BY-SA-4.0"
+  - "Apache-2.0"
+date-released: "2026-12-02"
+keywords:
+  - quantum error correction
+  - qLDPC codes
+  - CSS codes
+  - formal verification
+  - Lean 4
+  - belief propagation
+  - fault-tolerant logical gates

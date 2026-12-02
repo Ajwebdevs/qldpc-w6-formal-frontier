@@ -1,0 +1,24 @@
+NON-ABELIAN DIHEDRAL-METACYCLIC & MIRROR-FOLD T0 UPPER-BOUND RECEIPTS (2026-12-02)
+===================================================================================
+Claim Tier: T0 (witness-backed upper bounds; 250k-500k step dist-m4ri method=1,
+group-translation shift-scored fold evaluation, 1,500-trial 14-core NEON Pauli-RIS,
+and official qldpc-challenge 4-gate validation). Single-certifier CC lower bound
+d_X >= 16 verified in 6.5s on 980-196-19 via dist-m4ri method=2.
+Note: w <= 7 is a custom check-weight filter on qldpc-challenge (not a primary leaderboard cell).
+
+1. 980-196-19.json | CSS        | w=7 | [[980,196,<=19]]  | kd2/n=72.20 | C_7:C_14  | T0 | ALL 4 GATES PASS
+   sha256: 6290b6b1c47111aa07c153982929ae5ff5b3a849208b5e23b975f5f3c931eeb0
+2. 1000-200-19.json| CSS        | w=7 | [[1000,200,<=19]] | kd2/n=72.20 | C_5:C_20  | T0 | ALL 4 GATES PASS
+   sha256: ff9ec3839344a8e2c7c319e14d9f92badbd525044318b472adf773724494ab05
+3. 980-196-20.json | stabilizer | w=7 | [[980,196,<=20]]  | kd2/n=80.00 | C_7:C_28  | T0 | ALL 4 GATES PASS
+   sha256: f4ee4de3af5e90af837b5d85ff0cf767fdbe2d881ff0380e58bd6dbf4a6394f6
+4. 1000-200-20.json| stabilizer | w=7 | [[1000,200,<=20]] | kd2/n=80.00 | C_5:C_40  | T0 | ALL 4 GATES PASS
+   sha256: 4b5b5b0ab3bb7e7e24a050932eec7489b68fe77fb277560e3141355f57d3c970
+5. 980-140-17.json | stabilizer | w=6 | [[980,140,<=17]]  | kd2/n=41.29 | C_7:C_20  | T0 | ALL 4 GATES PASS
+   sha256: 6186ab80e9d504d6ef0dfa25fbd5b57cbebe787ffe06a6b84d71076b65731cad
+
+Official Gate Summary (5/5 files):
+- check_codes_format.py: PASS (rc=0, 5/5)
+- check_authorship.py --author Ajwebdevs: PASS (rc=0, 5/5)
+- qldpc_verify.py: PASS (rc=0, ok=True, 5/5)
+- validate_candidate.py (refute=True, dedup, novelty): PASS (passed=True, 0 refuted, 0 exact/WL duplicates, 0 dominators, 5/5)

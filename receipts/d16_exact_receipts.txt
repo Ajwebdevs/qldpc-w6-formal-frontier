@@ -1,0 +1,62 @@
+# NEON 512-bit 6-Thread Frontier Hunt Receipts (d >= 16 at n <= 512, d = 15 at n < 448)
+# Binary: independent C++23 512-bit exact verifier + dist-m4ri method=2
+# Independent exact verification: dist_m4ri method=2 (zero dmax hint) + build/json_exact_certify512 --no-sym --threads 6
+# New T2 Pareto winner exports (strictly new directory; certs/qldpc-challenge-export-wide/ untouched):
+#   certs/qldpc-challenge-export-d16/450-50-16.json
+#   certs/qldpc-challenge-export-d16/486-54-16.json
+#   certs/qldpc-challenge-export-d16/504-56-16.json
+#   certs/qldpc-challenge-export-d16/512-64-16.json
+
+## Phase 1 Sweep (d >= 16 at n <= 512, 6 threads)
+template=t7x16_b p1=32 p2=1 n=512 min_d=16 eval=32768/32768 z4=22878 mid_pass=46 deep_pass=0 sec=14.53
+template=t7x16_b p1=31 p2=1 n=496 min_d=16 eval=29791/29791 z4=21276 mid_pass=18 deep_pass=0 sec=11.14
+template=t7x16_b p1=30 p2=1 n=480 min_d=16 eval=27000/27000 z4=18330 mid_pass=5 deep_pass=0 sec=7.40
+template=t7x16_b p1=29 p2=1 n=464 min_d=16 eval=24389/24389 z4=17000 mid_pass=5 deep_pass=0 sec=6.57
+template=t7x16_b p1=16 p2=2 n=512 min_d=16 eval=26140/1048576 z4=16991 mid_pass=21 deep_pass=0 sec=10.24
+template=f8x18_a p1=28 p2=1 n=504 min_d=16 eval=26853/614656 z4=19393 mid_pass=227 deep_pass=1 sec=15.75 | HIT(k=56,d=16,dx=16,dz=16,c6=728,c=[1,13,2,16,25])
+template=f8x18_a p1=27 p2=1 n=486 min_d=16 eval=20772/531441 z4=14753 mid_pass=137 deep_pass=0 sec=11.87
+template=f8x18_a p1=26 p2=1 n=468 min_d=16 eval=30013/456976 z4=21086 mid_pass=81 deep_pass=0 sec=12.15
+template=f8x18_a p1=25 p2=1 n=450 min_d=16 eval=23658/390625 z4=16249 mid_pass=57 deep_pass=1 sec=9.57 | HIT(k=50,d=16,dx=16,dz=16,c6=550,c=[1,22,11,9,23])
+template=f8x18_b p1=28 p2=1 n=504 min_d=16 eval=14826/21952 z4=11015 mid_pass=314 deep_pass=2 sec=14.61 | HIT(k=56,d=16,dx=16,dz=16,c6=448,c=[1,14,22,2]) | HIT(k=56,d=16,dx=16,dz=16,c6=448,c=[1,7,12,0])
+template=f8x18_b p1=27 p2=1 n=486 min_d=16 eval=15096/19683 z4=11019 mid_pass=243 deep_pass=2 sec=11.48 | HIT(k=54,d=16,dx=16,dz=16,c6=432,c=[1,1,3,12]) | HIT(k=54,d=16,dx=16,dz=16,c6=432,c=[1,10,21,13])
+template=f8x18_b p1=26 p2=1 n=468 min_d=16 eval=13189/17576 z4=9566 mid_pass=119 deep_pass=0 sec=9.51
+
+## Phase 2 Sweep (deep max-hits=60 on t7x16_b p1=32, d>=17 check at n=504, smaller-n d=16/d=15 search, 6 threads)
+template=t7x16_b p1=32 p2=1 n=512 min_d=16 eval=32768/32768 z4=22878 mid_pass=51 deep_pass=2 sec=25.49 | HIT(k=64,d=16,dx=16,dz=16,c6=448,c=[1,21,8,1]) | HIT(k=64,d=16,dx=16,dz=16,c6=448,c=[1,24,8,23])
+template=t7x16_b p1=31 p2=1 n=496 min_d=16 eval=27734/29791 z4=19780 mid_pass=23 deep_pass=0 sec=16.11
+template=t7x16_b p1=16 p2=2 n=512 min_d=16 eval=30363/1048576 z4=19800 mid_pass=30 deep_pass=0 sec=18.01
+template=f8x18_a p1=28 p2=1 n=504 min_d=17 eval=32735/614656 z4=23605 mid_pass=19 deep_pass=0 sec=16.16
+template=f8x18_b p1=28 p2=1 n=504 min_d=17 eval=17568/21952 z4=13038 mid_pass=115 deep_pass=0 sec=14.97
+template=f8x18_a p1=24 p2=1 n=432 min_d=16 eval=42839/331776 z4=29221 mid_pass=34 deep_pass=0 sec=12.61
+template=f8x18_b p1=24 p2=1 n=432 min_d=16 eval=13824/13824 z4=9760 mid_pass=31 deep_pass=0 sec=7.68
+template=f8x18_a p1=23 p2=1 n=414 min_d=16 eval=42045/279841 z4=27854 mid_pass=15 deep_pass=0 sec=10.47
+template=t7x16_b p1=27 p2=1 n=432 min_d=15 eval=19683/19683 z4=13294 mid_pass=8 deep_pass=0 sec=6.44
+template=t7x16_b p1=26 p2=1 n=416 min_d=15 eval=17576/17576 z4=11240 mid_pass=4 deep_pass=0 sec=3.84
+template=t7x16_b p1=25 p2=1 n=400 min_d=15 eval=15625/15625 z4=10250 mid_pass=2 deep_pass=0 sec=2.91
+template=t7x16_b p1=24 p2=1 n=384 min_d=15 eval=13824/13824 z4=8462 mid_pass=0 deep_pass=0 sec=1.96
+template=t7x16_b p1=23 p2=1 n=368 min_d=15 eval=12167/12167 z4=7676 mid_pass=0 deep_pass=0 sec=1.58
+template=f8x18_a p1=20 p2=1 n=360 min_d=15 eval=57581/160000 z4=35949 mid_pass=11 deep_pass=0 sec=8.85
+template=f8x18_b p1=20 p2=1 n=360 min_d=15 eval=8000/8000 z4=5254 mid_pass=3 deep_pass=0 sec=1.55
+
+## Exact Solver 1: dist_m4ri method=2 (zero symmetry, zero dmax hint)
+f8x18_a_p25x1_450-50-16_1.json: n=450 k=50 | X=(0, 2.21s, 16 16 0) | Z=(0, 1.81s, 16 16 0) | template=f8x18_a p1=25 p2=1 coeffs=[1,22,11,9,23]
+f8x18_a_p28x1_504-56-16_1.json: n=504 k=56 | X=(0, 2.50s, 16 16 0) | Z=(0, 2.53s, 16 16 0) | template=f8x18_a p1=28 p2=1 coeffs=[1,13,2,16,25]
+f8x18_b_p27x1_486-54-16_1.json: n=486 k=54 | X=(0, 2.95s, 16 16 0) | Z=(0, 1.97s, 16 16 0) | template=f8x18_b p1=27 p2=1 coeffs=[1,1,3,12]
+f8x18_b_p27x1_486-54-16_2.json: n=486 k=54 | X=(0, 2.26s, 16 16 0) | Z=(0, 2.01s, 16 16 0) | template=f8x18_b p1=27 p2=1 coeffs=[1,10,21,13]
+f8x18_b_p28x1_504-56-16_1.json: n=504 k=56 | X=(0, 2.33s, 16 16 0) | Z=(0, 2.22s, 16 16 0) | template=f8x18_b p1=28 p2=1 coeffs=[1,14,22,2]
+f8x18_b_p28x1_504-56-16_2.json: n=504 k=56 | X=(0, 2.78s, 16 16 0) | Z=(0, 2.83s, 16 16 0) | template=f8x18_b p1=28 p2=1 coeffs=[1,7,12,0]
+t7x16_b_p32x1_512-64-16_1.json: n=512 k=64 | X=(0, 3.72s, 16 16 0) | Z=(0, 3.41s, 16 16 0) | template=t7x16_b p1=32 p2=1 coeffs=[1,21,8,1]
+t7x16_b_p32x1_512-64-16_2.json: n=512 k=64 | X=(0, 4.05s, 16 16 0) | Z=(0, 3.62s, 16 16 0) | template=t7x16_b p1=32 p2=1 coeffs=[1,24,8,23]
+
+## Exact Solver 2: build/json_exact_certify512 --no-sym --threads 6 --max-nodes 1000000000 --max-sec 120 (T1 -> T2)
+file=450-50-16.json n=450 k=50 opp_x_k=50 opp_z_k=50 w_max=6 fc_x=0 fc_z=0 ortho=1 sym=0 exact_x=1 exact_z=1 d_x=16 d_z=16 lb_x=16 lb_z=16 nodes_x=94043217 nodes_z=86868291 wx_ok=1 wz_ok=1 sec=10.622 wx=[56,57,81,121,131,146,148,216,219,248,256,281,316,403,406,444] wz=[31,56,90,114,156,231,232,241,248,266,306,315,341,389,407,448]
+file=486-54-16.json n=486 k=54 opp_x_k=54 opp_z_k=54 w_max=6 fc_x=0 fc_z=0 ortho=1 sym=0 exact_x=1 exact_z=1 d_x=16 d_z=16 lb_x=16 lb_z=16 nodes_x=95063148 nodes_z=80935933 wx_ok=1 wz_ok=1 sec=10.853 wx=[13,19,95,120,130,135,157,191,208,271,306,325,326,353,365,484] wz=[45,51,71,125,130,140,157,181,281,315,316,349,362,423,451,480]
+file=504-56-16.json n=504 k=56 opp_x_k=56 opp_z_k=56 w_max=6 fc_x=0 fc_z=0 ortho=1 sym=0 exact_x=1 exact_z=1 d_x=16 d_z=16 lb_x=16 lb_z=16 nodes_x=99202003 nodes_z=83563741 wx_ok=1 wz_ok=1 sec=10.113 wx=[76,87,91,123,150,165,267,341,369,379,382,383,432,469,479,483] wz=[64,88,103,116,131,158,162,305,337,347,361,362,375,418,474,484]
+file=512-64-16.json n=512 k=64 opp_x_k=64 opp_z_k=64 w_max=6 fc_x=0 fc_z=0 ortho=1 sym=0 exact_x=1 exact_z=1 d_x=16 d_z=16 lb_x=16 lb_z=16 nodes_x=167278236 nodes_z=162779505 wx_ok=1 wz_ok=1 sec=18.497 wx=[20,27,60,84,109,110,116,149,181,187,206,213,227,281,466,509] wz=[12,37,131,194,247,251,266,300,311,315,338,380,394,428,444,483]
+
+## Live Board Validation (read-only qldpc-challenge/verify/{check_codes_format,check_authorship,qldpc_verify,validate_candidate}.py)
+# 450-50-16.json: passed=true, board_advancing=true, dominated_by=[], advances_by=[d,k,n], d_only_gain=false, exact_duplicate_of=null, wl_equivalent_of=null, fingerprint=d7944bd22d9ef8b3, kd2/n=28.4444 (T2)
+# 486-54-16.json: passed=true, board_advancing=true, dominated_by=[], advances_by=[d,k,n], d_only_gain=false, exact_duplicate_of=null, wl_equivalent_of=null, fingerprint=e5156e23f69a79d4, kd2/n=28.4444 (T2)
+# 504-56-16.json: passed=true, board_advancing=true, dominated_by=[], advances_by=[d,k,n], d_only_gain=false, exact_duplicate_of=null, wl_equivalent_of=null, fingerprint=3c971c602527992c, kd2/n=28.4444 (T2)
+# 512-64-16.json: passed=true, board_advancing=true, dominated_by=[], advances_by=[d,k,n], d_only_gain=false, exact_duplicate_of=null, wl_equivalent_of=null, fingerprint=268dda2bbd6404f0, kd2/n=32.0000 (T2)
+# All 4 passed check_codes_format.py, check_authorship.py (--author Ajwebdevs), and qldpc_verify.py; git -C qldpc-challenge status -s is clean.

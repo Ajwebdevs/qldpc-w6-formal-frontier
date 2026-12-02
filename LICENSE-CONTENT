@@ -1,0 +1,38 @@
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+
+Copyright (c) 2026 Arjun S. Nair (@Ajwebdevs)
+
+All non-software research content in this repository — specifically the
+preprint and figures (paper/), mathematical proofs and lemmas (theory/),
+and verification receipts (receipts/) — is licensed under the Creative
+Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
+
+Full legal text:
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Summary of mandatory terms:
+You are free to:
+  - Share: copy and redistribute the material in any medium or format.
+  - Adapt: remix, transform, and build upon the material for any purpose.
+
+Under the following mandatory conditions:
+  - Attribution: You must give appropriate credit to Arjun S. Nair
+    (@Ajwebdevs) and cite https://github.com/Ajwebdevs/qldpc-w6-formal-frontier
+    (see CITATION.cff), provide a link to the CC BY-SA 4.0 license, and
+    indicate if changes were made.
+  - ShareAlike: If you remix, transform, or build upon the material, you
+    must distribute your contributions under the same CC BY-SA 4.0 license.
+  - No additional restrictions: You may not apply legal terms or
+    technological measures that legally restrict others from doing
+    anything the license permits.
+
+Additional Apache-2.0 grant for codes/ and PR submissions:
+All parity-check matrix JSON files in codes/ and PR-submitted certs/ and
+notes/ derived from this repository are additionally licensed under the
+Apache License, Version 2.0 (see NOTICE) for full compatibility with
+unitaryfoundation/qldpc-challenge.
+
+Software, Lean 4 formal verification modules, and verifier source code
+(core/lean/, campaigns/qldpc-w6/lean/, verify/, scripts/) are licensed
+under the GNU Affero General Public License v3.0 (AGPL-3.0); see LICENSE
+and NOTICE.

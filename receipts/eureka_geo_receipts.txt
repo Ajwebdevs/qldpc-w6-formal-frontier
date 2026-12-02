@@ -1,0 +1,36 @@
+2D-Local Bilayer & Planar Surface-Code Exact Receipts
+=====================================================
+Date: 2026-12-02
+Export Directory: codes/
+Author Handle: @Ajwebdevs
+Exact Solver: QEC-pages/dist-m4ri v0.17.5 method=2 (14 threads, zero symmetry)
+Verifier Stack: unitaryfoundation/qldpc-challenge verify/{check_codes_format,check_authorship,qldpc_verify,validate_candidate}.py
+
+SUMMARY TABLE (4/4 EXACT + 4/4 ALL-GATES PASS)
+----------------------------------------------
+1. 512-64-16.json  | CSS | w=6 | rho=2 | r=7.000000 | d=16 (EXACT: 11.199s X / 8.245s Z)
+   kd^2/n = 32.0000  (+14.3% vs local-2d-bilayer w<=6 leader 518-74-14 at 28.00; also > 240-20-19 at 30.08)
+   g      = 0.013328
+   Gates  : format=OK | authorship=OK (@ajwebdevs) | qldpc_verify=OK (local-2d-bilayer, weight-6) |
+            validate_candidate=PASS (board_advancing=True, dominated_by=[], dedup=None, wl=None, refuted=False in 8000 RIS)
+
+2. 204-34-14.json  | CSS | w=8 | rho=2 | r=6.9283 (measured sqrt(48)=6.928203) | d=14 (EXACT: 1.310s X / 0.978s Z)
+   kd^2/n = 32.6667  (+8.6% vs local-2d-bilayer w<=8 leader 240-20-19 at 30.0833; n=204<240, k=34>20, r<7.0)
+   g      = 0.014178
+   Credits: 5x12 base template by @MicheldeMessieres (PR #4045, codes/996-166-32.json); pairing by @jacksongquera (PR #4102, codes/972-166-34.json).
+   Gates  : format=OK | authorship=OK (@ajwebdevs) | qldpc_verify=OK (local-2d-bilayer, weight-8) |
+            validate_candidate=PASS (board_advancing=True, dominated_by=[], dedup=None, wl=None, refuted=False in 8000 RIS)
+
+3. 228-38-14.json  | CSS | w=8 | rho=2 | r=7.000000 | d=14 (EXACT: 1.213s X / 1.723s Z)
+   kd^2/n = 32.6667  (co-#1 local-2d-bilayer w<=8; new parameters, +4 exact d over 228-38-10)
+   g      = 0.013605
+   Credits: 5x12 base template by @MicheldeMessieres (PR #4045, codes/996-166-32.json); pairing by @jacksongquera (PR #4102, codes/972-166-34.json).
+   Gates  : format=OK | authorship=OK (@ajwebdevs) | qldpc_verify=OK (local-2d-bilayer, weight-8) |
+            validate_candidate=PASS (board_advancing=True, dominated_by=[], dedup=None, wl=None, refuted=False in 8000 RIS)
+
+4. 984-114-4.json  | CSS | w=4 | rho=1 | r=1.414214 (sqrt(2)) | d=4 (EXACT: 0.038s X / 0.043s Z + NEON 1024-bit connected-support)
+   kd^2/n = 1.853659
+   g      = 1.853659 (4kd^2/(n rho^2 r^4) = 1824/984; beats geometric efficiency leader 982-113-4 at 1.841141 by +0.012518)
+   Construction: 4-corner 45-degree period-4 staircase-clipped split-boundary planar surface code on 25x48 Z^2 (split_x=12, depth=2), building on @vaibhav-baj (codes/957-105-4.json) and @bargainlandz-code (codes/982-113-4.json).
+   Gates  : format=OK | authorship=OK (@ajwebdevs) | qldpc_verify=OK (local-2d-single, weight-4) |
+            validate_candidate=PASS (board_advancing=True, dominated_by=[], dedup=None, wl=None, refuted=False in 8000 RIS)
